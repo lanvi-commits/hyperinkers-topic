@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Hyper Inkers — Sơ đồ topic cluster · 02/12/2026</title>
+<title>Hyper Inkers — Sơ đồ topic cluster + bài dự kiến · 02/12/2026</title>
 <style>
 :root{
   --brand-bg:#0F0F0F; --brand-bg-deep:#000000; --brand-bg-elev:#161616;
@@ -13,6 +13,7 @@
   --brand-radius-sm:3px; --brand-radius-md:8px;
   --st-good:#3FB950; --st-bad:#F85149; --st-bad-soft:rgba(248,81,73,.10); --st-warn:#E3B341; --st-info:#58A6FF;
   --soft-text:#d8d4cd; --blog:#8B949E;
+  --plan:#B48CFF; --plan-soft:rgba(180,140,255,.14); --plan-text:#CDB4FF;
   --mono:'SF Mono',ui-monospace,Menlo,Consolas,monospace;
   --sans:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
   --maxw:1160px;
@@ -52,7 +53,9 @@ table{width:100%;border-collapse:collapse;font-size:13px}
 th,td{padding:7px 10px;border-top:1px solid var(--brand-border);text-align:left;vertical-align:top}
 th{color:var(--brand-muted);font-weight:700;font-size:12px}
 td.num{text-align:right;font-variant-numeric:tabular-nums} td.bad{color:var(--st-bad);font-weight:700}
-td.small{font-size:12px;color:var(--brand-muted)} tr.row-404 td{color:var(--st-bad)}
+td.small{font-size:12px;color:var(--brand-muted)} tr.row-404 td{color:var(--st-bad)} tr.row-plan td{color:var(--plan-text)}
+.chip-plan{border-color:var(--plan);background:var(--plan-soft);color:var(--plan-text)} .chip-plan b{color:var(--plan-text)}
+.lg-plan{color:var(--plan-text)}
 .legend{display:flex;flex-wrap:wrap;gap:14px 20px;font-size:13px;color:var(--brand-muted);margin:12px 0}
 .legend span{display:inline-flex;align-items:center;gap:7px}
 .sw{display:inline-block;width:26px;height:0;border-top:2.5px solid}
@@ -67,6 +70,11 @@ td.small{font-size:12px;color:var(--brand-muted)} tr.row-404 td{color:var(--st-b
 .n-orphan{stroke:var(--st-bad);stroke-width:3}
 .e-both{stroke:var(--st-good);stroke-width:2} .e-up{stroke:var(--st-warn);stroke-width:2}
 .e-down{stroke:var(--st-info);stroke-width:2;stroke-dasharray:6 4} .e-none{stroke:var(--st-bad);stroke-width:1.3;stroke-dasharray:2 5}
+.n-plan{fill:var(--plan-soft);stroke:var(--plan);stroke-width:2;stroke-dasharray:3 2} .lbl-plan{fill:var(--plan-text);font-style:italic}
+.e-plan{stroke:var(--plan);stroke-width:1.2;stroke-dasharray:3 4;opacity:.55} .e-tree{stroke:var(--brand-border);stroke-width:1.5;fill:none}
+.grp{fill:var(--brand-bg-deep);stroke:var(--brand-border)} .grp-t{font:700 12.5px var(--sans);fill:var(--brand-text)}
+.grp-n{font:11px var(--sans);fill:var(--brand-muted)} .lbl-sm{font-size:12px}
+.ov-plan{fill:var(--plan-soft);stroke:var(--plan);stroke-width:2;stroke-dasharray:6 4} .ov-np{fill:var(--plan-text)}
 .e-peer{stroke:var(--brand-muted);stroke-width:.8;opacity:.22} .e-broken{stroke:var(--st-bad);stroke-width:1.3;stroke-dasharray:4 3}
 .band{font:800 11px var(--sans);letter-spacing:.16em;fill:var(--brand-muted)} .divider{stroke:var(--brand-border);stroke-dasharray:4 6}
 .ov-edge{stroke:var(--brand-muted);opacity:.38}
@@ -89,16 +97,16 @@ table.matrix{font-size:12px;min-width:860px}
 <nav class="topbar" aria-label="Mục lục"><div class="wrap"><a href="#tong">Tổng quan</a><a href="#ma-tran">Ma trận</a><a href="#c-home">1. Trang chủ &amp; thương hiệu</a><a href="#c-style">2. Dịch vụ xăm theo phong cách</a><a href="#c-artist">3. Thợ xăm</a><a href="#c-cover">4. Cover-up &amp; sửa hình xăm</a><a href="#c-pierce">5. Xỏ khuyên (Piercing)</a><a href="#c-place">6. Vị trí xăm &amp; mức đau</a><a href="#c-cost">7. Giá, kích thước &amp; thời gian</a><a href="#c-first">8. Chuẩn bị &amp; quy trình xăm</a><a href="#c-talk">9. Chọn &amp; trao đổi với thợ</a><a href="#c-design">10. Ý tưởng, phong cách &amp; mẫu</a><a href="#c-care">11. Chăm sóc sau xăm</a><a href="#c-stats">12. Thống kê ngành (toàn nước Mỹ)</a></div></nav>
 <header class="hero"><div class="wrap">
   <p class="eyebrow">Hyper Inkers · Topic cluster map</p>
-  <h1>Sơ đồ 12 cụm chủ đề của hyperinkers.com</h1>
+  <h1>Sơ đồ 12 cụm chủ đề của hyperinkers.com <span style="color:var(--plan-text)">+ bài dự kiến</span></h1>
   <p class="lead">Dữ liệu là toàn bộ 103 URL trong sitemap, crawl ngày 02/12/2026. Mỗi cụm có một trụ (pillar) và các trang con. Đường nối giữa các trang là link thật nằm trong thân bài.</p>
   <div class="meta-row"><span class="chip"><b>103</b> URL trong sitemap</span><span class="chip"><b>70</b> bài blog</span>
-  <span class="chip"><b>32</b> page</span><span class="chip">Không tính link ở menu, footer, breadcrumb, khối bài liên quan và author box</span></div>
+  <span class="chip"><b>32</b> page</span><span class="chip chip-plan"><b>+81</b> bài dự kiến (tím)</span><span class="chip">Không tính link ở menu, footer, breadcrumb, khối bài liên quan và author box</span></div>
 </div></header>
 
 <section id="tong"><div class="wrap">
   <p class="sec-tag">TỔNG QUAN</p>
   <h2 class="sec">Bản đồ các cụm</h2>
-  <p class="sec-sub">Kích thước vòng tròn = số URL trong cụm. Độ dày đường nối = số link giữa hai cụm (chỉ vẽ cặp có từ 3 link trở lên). Rê chuột để xem số chính xác.</p>
+  <p class="sec-sub">Kích thước vòng tròn = số URL đang có trong cụm. Vòng tím nét đứt bên ngoài = quy mô cụm sau khi viết thêm bài dự kiến (số tím). Độ dày đường nối = số link giữa hai cụm (chỉ vẽ cặp có từ 3 link trở lên). Rê chuột để xem số chính xác.</p>
   <div class="diagram"><svg viewBox="0 0 1100 560" role="img" aria-label="Bản đồ tổng 12 cụm và link giữa các cụm">
 <text class="band" x="20" y="24">TRANG TIỀN (dịch vụ · thương hiệu)</text>
 <line class="divider" x1="20" y1="300" x2="1080" y2="300"/>
@@ -132,13 +140,13 @@ table.matrix{font-size:12px;min-width:860px}
 <g class="node"><title>Dịch vụ xăm theo phong cách: 15 URL</title><circle class="ov-money" cx="230" cy="200" r="45"/><text class="ov-n" x="230" y="205" text-anchor="middle">15</text><text class="ov-l" x="230" y="260" text-anchor="middle">Dịch vụ xăm theo phong cách</text></g>
 <g class="node"><title>Thợ xăm: 6 URL</title><circle class="ov-money" cx="450" cy="215" r="35"/><text class="ov-n" x="450" y="220" text-anchor="middle">6</text><text class="ov-l" x="450" y="265" text-anchor="middle">Thợ xăm</text></g>
 <g class="node"><title>Cover-up &amp; sửa hình xăm: 4 URL</title><circle class="ov-money" cx="680" cy="215" r="32"/><text class="ov-n" x="680" y="220" text-anchor="middle">4</text><text class="ov-l" x="680" y="262" text-anchor="middle">Cover-up &amp; sửa hình xăm</text></g>
-<g class="node"><title>Xỏ khuyên (Piercing): 13 URL</title><circle class="ov-money ov-iso" cx="920" cy="190" r="43"/><text class="ov-n" x="920" y="195" text-anchor="middle">13</text><text class="ov-l" x="920" y="248" text-anchor="middle">Xỏ khuyên (Piercing)</text></g>
+<g class="node"><title>Xỏ khuyên (Piercing): 13 URL + 58 bài dự kiến</title><circle class="ov-plan" cx="920" cy="190" r="77"/><circle class="ov-money ov-iso" cx="920" cy="190" r="43"/><text class="ov-n" x="920" y="195" text-anchor="middle"><tspan>13</tspan><tspan class="ov-np"> +58</tspan></text><text class="ov-l" x="920" y="282" text-anchor="middle">Xỏ khuyên (Piercing)</text></g>
 <g class="node"><title>Vị trí xăm &amp; mức đau: 23 URL</title><circle class="ov-info" cx="130" cy="430" r="52"/><text class="ov-n" x="130" y="435" text-anchor="middle">23</text><text class="ov-l" x="130" y="497" text-anchor="middle">Vị trí xăm &amp; mức đau</text></g>
 <g class="node"><title>Giá, kích thước &amp; thời gian: 5 URL</title><circle class="ov-info" cx="310" cy="500" r="34"/><text class="ov-n" x="310" y="505" text-anchor="middle">5</text><text class="ov-l" x="310" y="549" text-anchor="middle">Giá, kích thước &amp; thời gian</text></g>
 <g class="node"><title>Chuẩn bị &amp; quy trình xăm: 9 URL</title><circle class="ov-info" cx="450" cy="385" r="39"/><text class="ov-n" x="450" y="390" text-anchor="middle">9</text><text class="ov-l" x="450" y="439" text-anchor="middle">Chuẩn bị &amp; quy trình xăm</text></g>
 <g class="node"><title>Chọn &amp; trao đổi với thợ: 6 URL</title><circle class="ov-info" cx="610" cy="490" r="35"/><text class="ov-n" x="610" y="495" text-anchor="middle">6</text><text class="ov-l" x="610" y="540" text-anchor="middle">Chọn &amp; trao đổi với thợ</text></g>
-<g class="node"><title>Ý tưởng, phong cách &amp; mẫu: 4 URL</title><circle class="ov-info" cx="760" cy="385" r="32"/><text class="ov-n" x="760" y="390" text-anchor="middle">4</text><text class="ov-l" x="760" y="432" text-anchor="middle">Ý tưởng, phong cách &amp; mẫu</text></g>
-<g class="node"><title>Chăm sóc sau xăm: 5 URL</title><circle class="ov-info" cx="890" cy="495" r="34"/><text class="ov-n" x="890" y="500" text-anchor="middle">5</text><text class="ov-l" x="890" y="544" text-anchor="middle">Chăm sóc sau xăm</text></g>
+<g class="node"><title>Ý tưởng, phong cách &amp; mẫu: 4 URL + 15 bài dự kiến</title><circle class="ov-plan" cx="760" cy="385" r="49"/><circle class="ov-info" cx="760" cy="385" r="32"/><text class="ov-n" x="760" y="390" text-anchor="middle"><tspan>4</tspan><tspan class="ov-np"> +15</tspan></text><text class="ov-l" x="760" y="449" text-anchor="middle">Ý tưởng, phong cách &amp; mẫu</text></g>
+<g class="node"><title>Chăm sóc sau xăm: 5 URL + 8 bài dự kiến</title><circle class="ov-plan" cx="890" cy="495" r="43"/><circle class="ov-info" cx="890" cy="495" r="34"/><text class="ov-n" x="890" y="500" text-anchor="middle"><tspan>5</tspan><tspan class="ov-np"> +8</tspan></text><text class="ov-l" x="890" y="553" text-anchor="middle">Chăm sóc sau xăm</text></g>
 <g class="node"><title>Thống kê ngành (toàn nước Mỹ): 3 URL</title><circle class="ov-info" cx="985" cy="375" r="30"/><text class="ov-n" x="985" y="380" text-anchor="middle">3</text><text class="ov-l" x="985" y="420" text-anchor="middle">Thống kê ngành (toàn nước Mỹ)</text></g>
 </svg></div>
   <ul class="notes findings">
@@ -157,6 +165,8 @@ table.matrix{font-size:12px;min-width:860px}
     <span><i class="dot" style="background:var(--blog)"></i>Blog</span>
     <span><i class="dot" style="background:var(--st-info)"></i>Hub phụ</span>
     <span><i class="dot" style="border:3px solid var(--st-bad)"></i>Viền đỏ = không có link vào (mồ côi)</span>
+    <span class="lg-plan"><i class="dot" style="background:var(--plan-soft);border:2px dashed var(--plan)"></i><b>Tím = bài dự kiến, chưa viết</b></span>
+    <span class="lg-plan"><i class="dot" style="border-radius:2px;background:var(--plan-soft);border:2px dashed var(--plan)"></i>Ô vuông tím = dự kiến làm trang dịch vụ</span>
   </div>
 </div></section>
 
@@ -209,130 +219,130 @@ Award-Winning Tattoo Shop In San Antonio, TX
   <h2 class="sec">Dịch vụ xăm theo phong cách</h2>
   <p class="sec-sub">Intent: <b>{style} tattoo san antonio — tìm thợ/tiệm theo style</b></p>
   <div class="meta-row"><span class="chip"><b>15</b> URL</span><span class="chip"><b>26.994</b> chữ</span><span class="chip"><b>13/14</b> con nối hai chiều với trụ</span></div>
-  <div class="diagram"><svg viewBox="0 0 1100 510" role="img" aria-label="Sơ đồ cụm Dịch vụ xăm theo phong cách">
-<line class="e-peer" x1="550" y1="55" x2="550" y2="455"/>
-<line class="e-peer" x1="550" y1="55" x2="463" y2="75"/>
-<line class="e-peer" x1="550" y1="55" x2="706" y2="130"/>
-<line class="e-peer" x1="550" y1="55" x2="394" y2="130"/>
-<line class="e-peer" x1="550" y1="55" x2="637" y2="75"/>
-<line class="e-peer" x1="637" y1="75" x2="637" y2="435"/>
-<line class="e-peer" x1="637" y1="75" x2="463" y2="75"/>
-<line class="e-peer" x1="637" y1="75" x2="550" y2="55"/>
-<line class="e-peer" x1="637" y1="75" x2="706" y2="130"/>
-<line class="e-peer" x1="637" y1="75" x2="745" y2="300"/>
-<line class="e-peer" x1="706" y1="130" x2="745" y2="300"/>
-<line class="e-peer" x1="706" y1="130" x2="637" y2="75"/>
-<line class="e-peer" x1="706" y1="130" x2="550" y2="455"/>
-<line class="e-peer" x1="706" y1="130" x2="550" y2="55"/>
-<line class="e-peer" x1="745" y1="210" x2="394" y2="130"/>
-<line class="e-peer" x1="745" y1="210" x2="745" y2="300"/>
-<line class="e-peer" x1="745" y1="210" x2="355" y2="210"/>
-<line class="e-peer" x1="745" y1="210" x2="550" y2="55"/>
-<line class="e-peer" x1="745" y1="300" x2="637" y2="435"/>
-<line class="e-peer" x1="745" y1="300" x2="394" y2="380"/>
-<line class="e-peer" x1="745" y1="300" x2="706" y2="130"/>
-<line class="e-peer" x1="745" y1="300" x2="706" y2="380"/>
-<line class="e-peer" x1="745" y1="300" x2="463" y2="435"/>
-<line class="e-peer" x1="745" y1="300" x2="355" y2="300"/>
-<line class="e-peer" x1="745" y1="300" x2="637" y2="75"/>
-<line class="e-peer" x1="706" y1="380" x2="745" y2="300"/>
-<line class="e-peer" x1="706" y1="380" x2="637" y2="435"/>
-<line class="e-peer" x1="706" y1="380" x2="550" y2="55"/>
-<line class="e-peer" x1="637" y1="435" x2="463" y2="75"/>
-<line class="e-peer" x1="637" y1="435" x2="550" y2="55"/>
-<line class="e-peer" x1="637" y1="435" x2="706" y2="130"/>
-<line class="e-peer" x1="637" y1="435" x2="706" y2="380"/>
-<line class="e-peer" x1="637" y1="435" x2="745" y2="300"/>
-<line class="e-peer" x1="637" y1="435" x2="637" y2="75"/>
-<line class="e-peer" x1="550" y1="455" x2="745" y2="210"/>
-<line class="e-peer" x1="550" y1="455" x2="463" y2="75"/>
-<line class="e-peer" x1="550" y1="455" x2="706" y2="130"/>
-<line class="e-peer" x1="550" y1="455" x2="550" y2="55"/>
-<line class="e-peer" x1="550" y1="455" x2="637" y2="75"/>
-<line class="e-peer" x1="463" y1="435" x2="745" y2="300"/>
-<line class="e-peer" x1="463" y1="435" x2="355" y2="300"/>
-<line class="e-peer" x1="463" y1="435" x2="637" y2="435"/>
-<line class="e-peer" x1="463" y1="435" x2="394" y2="380"/>
-<line class="e-peer" x1="394" y1="380" x2="394" y2="130"/>
-<line class="e-peer" x1="394" y1="380" x2="745" y2="300"/>
-<line class="e-peer" x1="394" y1="380" x2="355" y2="300"/>
-<line class="e-peer" x1="394" y1="380" x2="463" y2="75"/>
-<line class="e-peer" x1="355" y1="300" x2="745" y2="300"/>
-<line class="e-peer" x1="355" y1="300" x2="463" y2="75"/>
-<line class="e-peer" x1="355" y1="300" x2="394" y2="380"/>
-<line class="e-peer" x1="355" y1="210" x2="394" y2="130"/>
-<line class="e-peer" x1="355" y1="210" x2="745" y2="210"/>
-<line class="e-peer" x1="355" y1="210" x2="550" y2="55"/>
-<line class="e-peer" x1="394" y1="130" x2="355" y2="300"/>
-<line class="e-peer" x1="394" y1="130" x2="745" y2="210"/>
-<line class="e-peer" x1="394" y1="130" x2="394" y2="380"/>
-<line class="e-peer" x1="463" y1="75" x2="637" y2="435"/>
-<line class="e-peer" x1="463" y1="75" x2="394" y2="380"/>
-<line class="e-peer" x1="463" y1="75" x2="706" y2="130"/>
-<line class="e-peer" x1="463" y1="75" x2="550" y2="55"/>
-<line class="e-peer" x1="463" y1="75" x2="463" y2="435"/>
-<line class="e-peer" x1="463" y1="75" x2="355" y2="300"/>
-<line class="e-peer" x1="463" y1="75" x2="637" y2="75"/>
-<line class="e-peer" x1="463" y1="75" x2="355" y2="210"/>
-<line class="e-both" x1="550" y1="255" x2="550" y2="55"/>
-<line class="e-both" x1="550" y1="255" x2="637" y2="75"/>
-<line class="e-both" x1="550" y1="255" x2="706" y2="130"/>
-<line class="e-both" x1="550" y1="255" x2="745" y2="210"/>
-<line class="e-down" x1="550" y1="255" x2="745" y2="300"/>
-<line class="e-both" x1="550" y1="255" x2="706" y2="380"/>
-<line class="e-both" x1="550" y1="255" x2="637" y2="435"/>
-<line class="e-both" x1="550" y1="255" x2="550" y2="455"/>
-<line class="e-both" x1="550" y1="255" x2="463" y2="435"/>
-<line class="e-both" x1="550" y1="255" x2="394" y2="380"/>
-<line class="e-both" x1="550" y1="255" x2="355" y2="300"/>
-<line class="e-both" x1="550" y1="255" x2="355" y2="210"/>
-<line class="e-both" x1="550" y1="255" x2="394" y2="130"/>
-<line class="e-both" x1="550" y1="255" x2="463" y2="75"/>
+  <div class="diagram"><svg viewBox="0 0 1100 482" role="img" aria-label="Sơ đồ cụm Dịch vụ xăm theo phong cách">
+<line class="e-peer" x1="550" y1="55" x2="550" y2="427"/>
+<line class="e-peer" x1="550" y1="55" x2="405" y2="125"/>
+<line class="e-peer" x1="550" y1="55" x2="631" y2="73"/>
+<line class="e-peer" x1="550" y1="55" x2="469" y2="73"/>
+<line class="e-peer" x1="550" y1="55" x2="695" y2="125"/>
+<line class="e-peer" x1="631" y1="73" x2="550" y2="55"/>
+<line class="e-peer" x1="631" y1="73" x2="631" y2="409"/>
+<line class="e-peer" x1="631" y1="73" x2="469" y2="73"/>
+<line class="e-peer" x1="631" y1="73" x2="695" y2="125"/>
+<line class="e-peer" x1="631" y1="73" x2="731" y2="282"/>
+<line class="e-peer" x1="695" y1="125" x2="731" y2="282"/>
+<line class="e-peer" x1="695" y1="125" x2="631" y2="73"/>
+<line class="e-peer" x1="695" y1="125" x2="550" y2="55"/>
+<line class="e-peer" x1="695" y1="125" x2="550" y2="427"/>
+<line class="e-peer" x1="731" y1="200" x2="369" y2="200"/>
+<line class="e-peer" x1="731" y1="200" x2="731" y2="282"/>
+<line class="e-peer" x1="731" y1="200" x2="550" y2="55"/>
+<line class="e-peer" x1="731" y1="200" x2="405" y2="125"/>
+<line class="e-peer" x1="731" y1="282" x2="631" y2="73"/>
+<line class="e-peer" x1="731" y1="282" x2="631" y2="409"/>
+<line class="e-peer" x1="731" y1="282" x2="469" y2="409"/>
+<line class="e-peer" x1="731" y1="282" x2="695" y2="125"/>
+<line class="e-peer" x1="731" y1="282" x2="405" y2="357"/>
+<line class="e-peer" x1="731" y1="282" x2="695" y2="357"/>
+<line class="e-peer" x1="731" y1="282" x2="369" y2="282"/>
+<line class="e-peer" x1="695" y1="357" x2="731" y2="282"/>
+<line class="e-peer" x1="695" y1="357" x2="631" y2="409"/>
+<line class="e-peer" x1="695" y1="357" x2="550" y2="55"/>
+<line class="e-peer" x1="631" y1="409" x2="550" y2="55"/>
+<line class="e-peer" x1="631" y1="409" x2="631" y2="73"/>
+<line class="e-peer" x1="631" y1="409" x2="469" y2="73"/>
+<line class="e-peer" x1="631" y1="409" x2="695" y2="125"/>
+<line class="e-peer" x1="631" y1="409" x2="695" y2="357"/>
+<line class="e-peer" x1="631" y1="409" x2="731" y2="282"/>
+<line class="e-peer" x1="550" y1="427" x2="550" y2="55"/>
+<line class="e-peer" x1="550" y1="427" x2="631" y2="73"/>
+<line class="e-peer" x1="550" y1="427" x2="469" y2="73"/>
+<line class="e-peer" x1="550" y1="427" x2="695" y2="125"/>
+<line class="e-peer" x1="550" y1="427" x2="731" y2="200"/>
+<line class="e-peer" x1="469" y1="409" x2="731" y2="282"/>
+<line class="e-peer" x1="469" y1="409" x2="369" y2="282"/>
+<line class="e-peer" x1="469" y1="409" x2="631" y2="409"/>
+<line class="e-peer" x1="469" y1="409" x2="405" y2="357"/>
+<line class="e-peer" x1="405" y1="357" x2="469" y2="73"/>
+<line class="e-peer" x1="405" y1="357" x2="369" y2="282"/>
+<line class="e-peer" x1="405" y1="357" x2="731" y2="282"/>
+<line class="e-peer" x1="405" y1="357" x2="405" y2="125"/>
+<line class="e-peer" x1="369" y1="282" x2="469" y2="73"/>
+<line class="e-peer" x1="369" y1="282" x2="731" y2="282"/>
+<line class="e-peer" x1="369" y1="282" x2="405" y2="357"/>
+<line class="e-peer" x1="369" y1="200" x2="731" y2="200"/>
+<line class="e-peer" x1="369" y1="200" x2="550" y2="55"/>
+<line class="e-peer" x1="369" y1="200" x2="405" y2="125"/>
+<line class="e-peer" x1="405" y1="125" x2="369" y2="282"/>
+<line class="e-peer" x1="405" y1="125" x2="731" y2="200"/>
+<line class="e-peer" x1="405" y1="125" x2="405" y2="357"/>
+<line class="e-peer" x1="469" y1="73" x2="550" y2="55"/>
+<line class="e-peer" x1="469" y1="73" x2="631" y2="409"/>
+<line class="e-peer" x1="469" y1="73" x2="631" y2="73"/>
+<line class="e-peer" x1="469" y1="73" x2="469" y2="409"/>
+<line class="e-peer" x1="469" y1="73" x2="695" y2="125"/>
+<line class="e-peer" x1="469" y1="73" x2="405" y2="357"/>
+<line class="e-peer" x1="469" y1="73" x2="369" y2="200"/>
+<line class="e-peer" x1="469" y1="73" x2="369" y2="282"/>
+<line class="e-both" x1="550" y1="241" x2="550" y2="55"/>
+<line class="e-both" x1="550" y1="241" x2="631" y2="73"/>
+<line class="e-both" x1="550" y1="241" x2="695" y2="125"/>
+<line class="e-both" x1="550" y1="241" x2="731" y2="200"/>
+<line class="e-down" x1="550" y1="241" x2="731" y2="282"/>
+<line class="e-both" x1="550" y1="241" x2="695" y2="357"/>
+<line class="e-both" x1="550" y1="241" x2="631" y2="409"/>
+<line class="e-both" x1="550" y1="241" x2="550" y2="427"/>
+<line class="e-both" x1="550" y1="241" x2="469" y2="409"/>
+<line class="e-both" x1="550" y1="241" x2="405" y2="357"/>
+<line class="e-both" x1="550" y1="241" x2="369" y2="282"/>
+<line class="e-both" x1="550" y1="241" x2="369" y2="200"/>
+<line class="e-both" x1="550" y1="241" x2="405" y2="125"/>
+<line class="e-both" x1="550" y1="241" x2="469" y2="73"/>
 <g class="node"><title>/tattoo/black-and-grey-tattoos-san-antonio
 Black and Grey Tattoo Artists in San Antonio
 1.819 chữ · 13 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="550" cy="55" r="7"/><text class="lbl" x="550" y="41" text-anchor="middle">black-and-grey</text></g>
 <g class="node"><title>/tattoo/realism-tattoos-san-antonio
 Best Realism Tattoo Artist in San Antonio
-1.693 chữ · 9 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="637" cy="75" r="7"/><text class="lbl" x="651" y="79" text-anchor="start">realism</text></g>
+1.693 chữ · 9 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="631" cy="73" r="7"/><text class="lbl" x="645" y="77" text-anchor="start">realism</text></g>
 <g class="node"><title>/tattoo/portrait-tattoos-san-antonio
 Portrait tattoo artists in San Antonio
-1.494 chữ · 9 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="706" cy="130" r="7"/><text class="lbl" x="720" y="134" text-anchor="start">portrait</text></g>
+1.494 chữ · 9 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="695" cy="125" r="7"/><text class="lbl" x="709" y="129" text-anchor="start">portrait</text></g>
 <g class="node"><title>/tattoo/fine-line-tattoos-san-antonio
 Fine Line Tattoo Artists in San Antonio
-1.654 chữ · 9 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="745" cy="210" r="7"/><text class="lbl" x="759" y="214" text-anchor="start">fine-line</text></g>
+1.654 chữ · 9 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="731" cy="200" r="7"/><text class="lbl" x="745" y="204" text-anchor="start">fine-line</text></g>
 <g class="node"><title>/tattoo/color-tattoo-in-san-antonio
 Color tattoo Artists in San Antonio
-1.827 chữ · 11 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="745" cy="300" r="7"/><text class="lbl" x="759" y="304" text-anchor="start">color</text></g>
+1.827 chữ · 11 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="731" cy="282" r="7"/><text class="lbl" x="745" y="286" text-anchor="start">color</text></g>
 <g class="node"><title>/tattoo/anime-tattoo-in-san-antonio
 Anime Tattoo Artists in San Antonio
-1.705 chữ · 5 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="706" cy="380" r="7"/><text class="lbl" x="720" y="384" text-anchor="start">anime</text></g>
+1.705 chữ · 5 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="695" cy="357" r="7"/><text class="lbl" x="709" y="361" text-anchor="start">anime</text></g>
 <g class="node"><title>/tattoo/fantasy-tattoos-san-antonio
 Fantasy Tattoo Artists in San Antonio
-1.653 chữ · 7 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="637" cy="435" r="7"/><text class="lbl" x="651" y="439" text-anchor="start">fantasy</text></g>
+1.653 chữ · 7 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="631" cy="409" r="7"/><text class="lbl" x="645" y="413" text-anchor="start">fantasy</text></g>
 <g class="node"><title>/tattoo/angel-tattoo-in-san-antonio
 Best Angel Tattoo Artists in San Antonio
-1.781 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="550" cy="455" r="7"/><text class="lbl" x="550" y="477" text-anchor="middle">angel</text></g>
+1.781 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="550" cy="427" r="7"/><text class="lbl" x="550" y="449" text-anchor="middle">angel</text></g>
 <g class="node"><title>/tattoo/japanese-tattoo-in-san-antonio
 Japanese Tattoo Artists in San Antonio
-1.806 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="463" cy="435" r="7"/><text class="lbl" x="449" y="439" text-anchor="end">japanese</text></g>
+1.806 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="469" cy="409" r="7"/><text class="lbl" x="455" y="413" text-anchor="end">japanese</text></g>
 <g class="node"><title>/tattoo/traditional-tattoos-in-san-antonio
 American Traditional Tattoos Artist in San Antonio
-1.465 chữ · 6 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="394" cy="380" r="7"/><text class="lbl" x="380" y="384" text-anchor="end">traditional</text></g>
+1.465 chữ · 6 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="405" cy="357" r="7"/><text class="lbl" x="391" y="361" text-anchor="end">traditional</text></g>
 <g class="node"><title>/tattoo/neo-traditional-tattoos-in-san-antonio
 Neo-Traditional Tattoo Artists in San Antonio
-1.292 chữ · 6 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="355" cy="300" r="7"/><text class="lbl" x="341" y="304" text-anchor="end">neo-traditional</text></g>
+1.292 chữ · 6 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="369" cy="282" r="7"/><text class="lbl" x="355" y="286" text-anchor="end">neo-traditional</text></g>
 <g class="node"><title>/tattoo/geometric-tattoos-san-antonio
 Geometric Tattoo in San Antonio
-1.305 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="355" cy="210" r="7"/><text class="lbl" x="341" y="214" text-anchor="end">geometric</text></g>
+1.305 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="369" cy="200" r="7"/><text class="lbl" x="355" y="204" text-anchor="end">geometric</text></g>
 <g class="node"><title>/tattoo/best-script-tattoo-artists-in-san-antonio
 Best Script Tattoo Artists in San Antonio
-1.758 chữ · 7 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="394" cy="130" r="7"/><text class="lbl" x="380" y="134" text-anchor="end">script</text></g>
+1.758 chữ · 7 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="405" cy="125" r="7"/><text class="lbl" x="391" y="129" text-anchor="end">script</text></g>
 <g class="node"><title>/tattoo/best-tattoo-artists-in-san-antonio-for-sleeves
 San Antonio’s Premier Sleeve Tattoo Artists
-1.621 chữ · 9 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="463" cy="75" r="7"/><text class="lbl" x="449" y="79" text-anchor="end">sleeves</text></g>
+1.621 chữ · 9 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="469" cy="73" r="7"/><text class="lbl" x="455" y="77" text-anchor="end">sleeves</text></g>
 <g class="node"><title>/tattoo
 Best Custom Tattoo Service in San Antonio
-4.121 chữ · 19 trang link vào (ngữ cảnh)</title><rect class="pillar" x="475" y="233" width="150" height="44" rx="8"/><text class="pl-k" x="550" y="250" text-anchor="middle">TRỤ</text><text class="pl-t" x="550" y="267" text-anchor="middle">/tattoo</text></g>
+4.121 chữ · 19 trang link vào (ngữ cảnh)</title><rect class="pillar" x="475" y="219" width="150" height="44" rx="8"/><text class="pl-k" x="550" y="236" text-anchor="middle">TRỤ</text><text class="pl-t" x="550" y="253" text-anchor="middle">/tattoo</text></g>
 </svg></div>
   <ul class="notes"><li>Đây là cụm chặt nhất: 13/14 trang style link hai chiều với <code>/tattoo</code>, và các trang style link chéo nhau dày.</li><li>Có <b>5 link hỏng 404</b> tới thợ không còn hồ sơ: mancha (black-and-grey, anime), jackie (black-and-grey, fine-line), picasosworld/Pablo và damian (color).</li><li>Blog gần như không đẩy link sang cụm này: chỉ 2 bài (placement fine-line, sleeve) link tới trang style. Riêng <code>/blog/tattoo-styles-guide</code> (4.930 chữ) <b>không link trang style nào</b>.</li></ul>
   <details><summary>Bảng URL của cụm</summary><table><thead><tr><th>URL</th><th>Vai trò</th><th>Số chữ</th><th>Liên kết với trụ</th><th>Link vào*</th><th>Link ra cụm khác</th></tr></thead><tbody><tr><td><a href="https://hyperinkers.com/tattoo" target="_blank" rel="noopener"><code>/tattoo</code></a></td><td>Trụ</td><td class="num">4.121</td><td>—</td><td class="num">19</td><td class="small">Chuẩn bị &amp; quy trình xăm, Chăm sóc sau xăm, Chọn &amp; trao đổi với thợ, Giá, kích thước &amp; thời gian, Thợ xăm, Trang chủ &amp; thương hiệu, Vị trí xăm &amp; mức đau</td></tr><tr><td><a href="https://hyperinkers.com/tattoo/black-and-grey-tattoos-san-antonio" target="_blank" rel="noopener"><code>/tattoo/black-and-grey-tattoos-san-antonio</code></a></td><td>Con</td><td class="num">1.819</td><td>Hai chiều</td><td class="num">13</td><td class="small">Thợ xăm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/tattoo/realism-tattoos-san-antonio" target="_blank" rel="noopener"><code>/tattoo/realism-tattoos-san-antonio</code></a></td><td>Con</td><td class="num">1.693</td><td>Hai chiều</td><td class="num">9</td><td class="small">Thợ xăm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/tattoo/portrait-tattoos-san-antonio" target="_blank" rel="noopener"><code>/tattoo/portrait-tattoos-san-antonio</code></a></td><td>Con</td><td class="num">1.494</td><td>Hai chiều</td><td class="num">9</td><td class="small">Thợ xăm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/tattoo/fine-line-tattoos-san-antonio" target="_blank" rel="noopener"><code>/tattoo/fine-line-tattoos-san-antonio</code></a></td><td>Con</td><td class="num">1.654</td><td>Hai chiều</td><td class="num">9</td><td class="small">Thợ xăm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/tattoo/color-tattoo-in-san-antonio" target="_blank" rel="noopener"><code>/tattoo/color-tattoo-in-san-antonio</code></a></td><td>Con</td><td class="num">1.827</td><td>Chỉ trụ → con</td><td class="num">11</td><td class="small">Thợ xăm</td></tr><tr><td><a href="https://hyperinkers.com/tattoo/anime-tattoo-in-san-antonio" target="_blank" rel="noopener"><code>/tattoo/anime-tattoo-in-san-antonio</code></a></td><td>Con</td><td class="num">1.705</td><td>Hai chiều</td><td class="num">5</td><td class="small">Thợ xăm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/tattoo/fantasy-tattoos-san-antonio" target="_blank" rel="noopener"><code>/tattoo/fantasy-tattoos-san-antonio</code></a></td><td>Con</td><td class="num">1.653</td><td>Hai chiều</td><td class="num">7</td><td class="small">Thợ xăm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/tattoo/angel-tattoo-in-san-antonio" target="_blank" rel="noopener"><code>/tattoo/angel-tattoo-in-san-antonio</code></a></td><td>Con</td><td class="num">1.781</td><td>Hai chiều</td><td class="num">4</td><td class="small">Thợ xăm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/tattoo/japanese-tattoo-in-san-antonio" target="_blank" rel="noopener"><code>/tattoo/japanese-tattoo-in-san-antonio</code></a></td><td>Con</td><td class="num">1.806</td><td>Hai chiều</td><td class="num">4</td><td class="small">Thợ xăm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/tattoo/traditional-tattoos-in-san-antonio" target="_blank" rel="noopener"><code>/tattoo/traditional-tattoos-in-san-antonio</code></a></td><td>Con</td><td class="num">1.465</td><td>Hai chiều</td><td class="num">6</td><td class="small">Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/tattoo/neo-traditional-tattoos-in-san-antonio" target="_blank" rel="noopener"><code>/tattoo/neo-traditional-tattoos-in-san-antonio</code></a></td><td>Con</td><td class="num">1.292</td><td>Hai chiều</td><td class="num">6</td><td class="small">Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/tattoo/geometric-tattoos-san-antonio" target="_blank" rel="noopener"><code>/tattoo/geometric-tattoos-san-antonio</code></a></td><td>Con</td><td class="num">1.305</td><td>Hai chiều</td><td class="num">4</td><td class="small">Thợ xăm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/tattoo/best-script-tattoo-artists-in-san-antonio" target="_blank" rel="noopener"><code>/tattoo/best-script-tattoo-artists-in-san-antonio</code></a></td><td>Con</td><td class="num">1.758</td><td>Hai chiều</td><td class="num">7</td><td class="small">Thợ xăm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/tattoo/best-tattoo-artists-in-san-antonio-for-sleeves" target="_blank" rel="noopener"><code>/tattoo/best-tattoo-artists-in-san-antonio-for-sleeves</code></a></td><td>Con</td><td class="num">1.621</td><td>Hai chiều</td><td class="num">9</td><td class="small">Thợ xăm, Trang chủ &amp; thương hiệu</td></tr></tbody></table></details>
@@ -342,42 +352,42 @@ Best Custom Tattoo Service in San Antonio
   <h2 class="sec">Thợ xăm</h2>
   <p class="sec-sub">Intent: <b>tattoo artist san antonio — thực thể người</b></p>
   <div class="meta-row"><span class="chip"><b>6</b> URL</span><span class="chip"><b>7.835</b> chữ</span><span class="chip"><b>0/5</b> con nối hai chiều với trụ</span><span class="chip chip-bad"><b>4</b> URL 404 vẫn bị link</span></div>
-  <div class="diagram"><svg viewBox="0 0 1100 410" role="img" aria-label="Sơ đồ cụm Thợ xăm">
-<line class="e-peer" x1="646" y1="90" x2="601" y2="346"/>
-<line class="e-peer" x1="698" y1="179" x2="601" y2="346"/>
-<line class="e-peer" x1="601" y1="346" x2="698" y2="179"/>
-<line class="e-peer" x1="601" y1="346" x2="646" y2="90"/>
-<line class="e-down" x1="550" y1="205" x2="550" y2="55"/>
-<line class="e-down" x1="550" y1="205" x2="646" y2="90"/>
-<line class="e-down" x1="550" y1="205" x2="698" y2="179"/>
-<line class="e-down" x1="550" y1="205" x2="680" y2="280"/>
-<line class="e-up" x1="550" y1="205" x2="601" y2="346"/>
+  <div class="diagram"><svg viewBox="0 0 1100 392" role="img" aria-label="Sơ đồ cụm Thợ xăm">
+<line class="e-peer" x1="641" y1="88" x2="598" y2="328"/>
+<line class="e-peer" x1="689" y1="172" x2="598" y2="328"/>
+<line class="e-peer" x1="598" y1="328" x2="641" y2="88"/>
+<line class="e-peer" x1="598" y1="328" x2="689" y2="172"/>
+<line class="e-down" x1="550" y1="196" x2="550" y2="55"/>
+<line class="e-down" x1="550" y1="196" x2="641" y2="88"/>
+<line class="e-down" x1="550" y1="196" x2="689" y2="172"/>
+<line class="e-down" x1="550" y1="196" x2="672" y2="266"/>
+<line class="e-up" x1="550" y1="196" x2="598" y2="328"/>
 <g class="node"><title>/tattoo-artist/minh
 MEET MINH
 1.882 chữ · 16 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="550" cy="55" r="7"/><text class="lbl" x="550" y="41" text-anchor="middle">minh</text></g>
 <g class="node"><title>/tattoo-artist/navei
 MEET Navei
-971 chữ · 9 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="646" cy="90" r="7"/><text class="lbl" x="660" y="94" text-anchor="start">navei</text></g>
+971 chữ · 9 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="641" cy="88" r="7"/><text class="lbl" x="655" y="92" text-anchor="start">navei</text></g>
 <g class="node"><title>/tattoo-artist/nicole
 MEET NICOLE
-1.259 chữ · 6 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="698" cy="179" r="7"/><text class="lbl" x="712" y="183" text-anchor="start">nicole</text></g>
+1.259 chữ · 6 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="689" cy="172" r="7"/><text class="lbl" x="703" y="176" text-anchor="start">nicole</text></g>
 <g class="node"><title>/tattoo-artist/tai-hoa
 MEET Tai Hoa
-658 chữ · 5 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="680" cy="280" r="7"/><text class="lbl" x="694" y="284" text-anchor="start">tai-hoa</text></g>
+658 chữ · 5 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="672" cy="266" r="7"/><text class="lbl" x="686" y="270" text-anchor="start">tai-hoa</text></g>
 <g class="node"><title>/blog/female-tattoo-artists-san-antonio
 Female Tattoo Artists in San Antonio at Hyper Inkers: Specialties, Reviews, and Booking
-2.013 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="601" cy="346" r="7"/><text class="lbl" x="615" y="350" text-anchor="start">female-tattoo-artists-san-antonio</text></g>
+2.013 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="598" cy="328" r="7"/><text class="lbl" x="612" y="332" text-anchor="start">female-tattoo-artists-san-antonio</text></g>
 <g class="node"><title>/tattoo-artist/mancha
-404 — vẫn đang được link tới</title><circle class="n-404" cx="499" cy="346" r="7"/><text class="lbl lbl-dim" x="485" y="350" text-anchor="end">mancha · 404</text></g>
+404 — vẫn đang được link tới</title><circle class="n-404" cx="502" cy="328" r="7"/><text class="lbl lbl-dim" x="488" y="332" text-anchor="end">mancha · 404</text></g>
 <g class="node"><title>/tattoo-artist/jackie
-404 — vẫn đang được link tới</title><circle class="n-404" cx="420" cy="280" r="7"/><text class="lbl lbl-dim" x="406" y="284" text-anchor="end">jackie · 404</text></g>
+404 — vẫn đang được link tới</title><circle class="n-404" cx="428" cy="267" r="7"/><text class="lbl lbl-dim" x="414" y="271" text-anchor="end">jackie · 404</text></g>
 <g class="node"><title>/tattoo-artist/picasosworld
-404 — vẫn đang được link tới</title><circle class="n-404" cx="402" cy="179" r="7"/><text class="lbl lbl-dim" x="388" y="183" text-anchor="end">picasosworld (Pablo) · 404</text></g>
+404 — vẫn đang được link tới</title><circle class="n-404" cx="411" cy="172" r="7"/><text class="lbl lbl-dim" x="397" y="176" text-anchor="end">picasosworld (Pablo) · 404</text></g>
 <g class="node"><title>/tattoo-artist/damian
-404 — vẫn đang được link tới</title><circle class="n-404" cx="454" cy="90" r="7"/><text class="lbl lbl-dim" x="440" y="94" text-anchor="end">damian · 404</text></g>
+404 — vẫn đang được link tới</title><circle class="n-404" cx="459" cy="88" r="7"/><text class="lbl lbl-dim" x="445" y="92" text-anchor="end">damian · 404</text></g>
 <g class="node"><title>/tattoo-artist
 MEET OUR TALENTED SAN ANTONIO TATTOO ARTISTS
-1.052 chữ · 3 trang link vào (ngữ cảnh)</title><rect class="pillar" x="475" y="183" width="150" height="44" rx="8"/><text class="pl-k" x="550" y="200" text-anchor="middle">TRỤ</text><text class="pl-t" x="550" y="217" text-anchor="middle">/tattoo-artist</text></g>
+1.052 chữ · 3 trang link vào (ngữ cảnh)</title><rect class="pillar" x="475" y="174" width="150" height="44" rx="8"/><text class="pl-k" x="550" y="191" text-anchor="middle">TRỤ</text><text class="pl-t" x="550" y="208" text-anchor="middle">/tattoo-artist</text></g>
 </svg></div>
   <ul class="notes"><li>Trang thợ nhận nhiều link từ cụm style (28 link), đây là cầu nối người ↔ dịch vụ.</li><li><code>/tattoo-artist</code> chỉ link xuống 4 thợ. Trong thân bài, thợ không link ngược lên trang danh sách (chỉ có qua breadcrumb/menu).</li><li>Có 4 thợ vẫn được gắn trên trang style nhưng hồ sơ đã 404 (xem các nút đỏ).</li></ul>
   <details><summary>Bảng URL của cụm</summary><table><thead><tr><th>URL</th><th>Vai trò</th><th>Số chữ</th><th>Liên kết với trụ</th><th>Link vào*</th><th>Link ra cụm khác</th></tr></thead><tbody><tr><td><a href="https://hyperinkers.com/tattoo-artist" target="_blank" rel="noopener"><code>/tattoo-artist</code></a></td><td>Trụ</td><td class="num">1.052</td><td>—</td><td class="num">3</td><td class="small">Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/tattoo-artist/minh" target="_blank" rel="noopener"><code>/tattoo-artist/minh</code></a></td><td>Con</td><td class="num">1.882</td><td>Chỉ trụ → con</td><td class="num">16</td><td class="small">Cover-up &amp; sửa hình xăm, Dịch vụ xăm theo phong cách, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/tattoo-artist/navei" target="_blank" rel="noopener"><code>/tattoo-artist/navei</code></a></td><td>Con</td><td class="num">971</td><td>Chỉ trụ → con</td><td class="num">9</td><td class="small">Dịch vụ xăm theo phong cách, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/tattoo-artist/nicole" target="_blank" rel="noopener"><code>/tattoo-artist/nicole</code></a></td><td>Con</td><td class="num">1.259</td><td>Chỉ trụ → con</td><td class="num">6</td><td class="small">Dịch vụ xăm theo phong cách, Trang chủ &amp; thương hiệu, Xỏ khuyên (Piercing)</td></tr><tr><td><a href="https://hyperinkers.com/tattoo-artist/tai-hoa" target="_blank" rel="noopener"><code>/tattoo-artist/tai-hoa</code></a></td><td>Con</td><td class="num">658</td><td>Chỉ trụ → con</td><td class="num">5</td><td class="small">Dịch vụ xăm theo phong cách, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/blog/female-tattoo-artists-san-antonio" target="_blank" rel="noopener"><code>/blog/female-tattoo-artists-san-antonio</code></a></td><td>Con</td><td class="num">2.013</td><td>Chỉ con → trụ</td><td class="num">4</td><td class="small">Chọn &amp; trao đổi với thợ, Dịch vụ xăm theo phong cách, Trang chủ &amp; thương hiệu, Vị trí xăm &amp; mức đau</td></tr><tr class="row-404"><td><code>/tattoo-artist/mancha</code></td><td>404</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">được link từ: black-and-grey-tattoos-san-antonio, anime-tattoo-in-san-antonio</td></tr><tr class="row-404"><td><code>/tattoo-artist/jackie</code></td><td>404</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">được link từ: black-and-grey-tattoos-san-antonio, fine-line-tattoos-san-antonio</td></tr><tr class="row-404"><td><code>/tattoo-artist/picasosworld</code></td><td>404</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">được link từ: color-tattoo-in-san-antonio</td></tr><tr class="row-404"><td><code>/tattoo-artist/damian</code></td><td>404</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">được link từ: color-tattoo-in-san-antonio</td></tr></tbody></table></details>
@@ -411,206 +421,282 @@ Expert Tattoo Cover-Ups in San Antonio
   <p class="sec-tag">CỤM 05 · TIỀN</p>
   <h2 class="sec">Xỏ khuyên (Piercing)</h2>
   <p class="sec-sub">Intent: <b>piercing san antonio + kiến thức xỏ khuyên</b></p>
-  <div class="meta-row"><span class="chip"><b>13</b> URL</span><span class="chip"><b>19.476</b> chữ</span><span class="chip"><b>0/12</b> con nối hai chiều với trụ</span><span class="chip chip-bad"><b>12</b> URL không có link vào</span></div>
-  <div class="diagram"><svg viewBox="0 0 1100 470" role="img" aria-label="Sơ đồ cụm Xỏ khuyên (Piercing)">
-<line class="e-up" x1="550" y1="235" x2="550" y2="55"/>
-<line class="e-up" x1="550" y1="235" x2="640" y2="79"/>
-<line class="e-none" x1="550" y1="235" x2="706" y2="145"/>
-<line class="e-none" x1="550" y1="235" x2="730" y2="235"/>
-<line class="e-none" x1="550" y1="235" x2="706" y2="325"/>
-<line class="e-up" x1="550" y1="235" x2="640" y2="391"/>
-<line class="e-none" x1="550" y1="235" x2="550" y2="415"/>
-<line class="e-none" x1="550" y1="235" x2="460" y2="391"/>
-<line class="e-none" x1="550" y1="235" x2="394" y2="325"/>
-<line class="e-none" x1="550" y1="235" x2="370" y2="235"/>
-<line class="e-none" x1="550" y1="235" x2="394" y2="145"/>
-<line class="e-none" x1="550" y1="235" x2="460" y2="79"/>
+  <div class="meta-row"><span class="chip"><b>13</b> URL</span><span class="chip"><b>19.476</b> chữ</span><span class="chip"><b>0/12</b> con nối hai chiều với trụ</span><span class="chip chip-bad"><b>12</b> URL không có link vào</span><span class="chip chip-plan"><b>+58</b> bài dự kiến (chưa viết)</span></div>
+  <div class="diagram"><svg viewBox="0 0 1260 936" role="img" aria-label="Sơ đồ cây cụm Xỏ khuyên (Piercing)">
+<path class="e-tree" d="M630,62 C630,86 114,78 114,96"/>
+<line class="e-tree" x1="29" y1="128" x2="29" y2="474"/>
+<path class="e-tree" d="M630,62 C630,86 318,78 318,96"/>
+<line class="e-tree" x1="234" y1="128" x2="234" y2="870"/>
+<path class="e-tree" d="M630,62 C630,86 524,78 524,96"/>
+<line class="e-tree" x1="439" y1="128" x2="439" y2="546"/>
+<path class="e-tree" d="M630,62 C630,86 728,78 728,96"/>
+<line class="e-tree" x1="644" y1="128" x2="644" y2="654"/>
+<path class="e-tree" d="M630,62 C630,86 934,78 934,96"/>
+<line class="e-tree" x1="849" y1="128" x2="849" y2="258"/>
+<path class="e-tree" d="M630,62 C630,86 1138,78 1138,96"/>
+<line class="e-tree" x1="1054" y1="128" x2="1054" y2="402"/>
+<rect class="grp" x="15" y="96" width="197" height="32" rx="6"/><text class="grp-t" x="25" y="112">Chung &amp; chăm sóc</text><text class="grp-n" x="25" y="124">6 đang có · 4 dự kiến</text>
 <g class="node"><title>/blog/piercing-placements
 Complete Guide to Piercing Placements: How to Find Your Perfect Piercing Spot
-3.246 chữ · 0 trang link vào (ngữ cảnh)</title><circle class="n-sub n-orphan" cx="550" cy="55" r="11"/><text class="lbl" x="550" y="41" text-anchor="middle">piercing-placements</text></g>
+3.246 chữ · 0 trang link vào (ngữ cảnh)
+Liên kết với /piercing: Chỉ con → trụ</title><circle class="n-sub n-orphan" cx="29" cy="150" r="7"/><text class="lbl lbl-sm" x="42" y="154"><tspan x="42" dy="0">piercing-placements</tspan></text></g>
 <g class="node"><title>/blog/best-piercing-for-beginners
 What is The Best Piercing for Beginners? 4 Places to Consider
-1.897 chữ · 0 trang link vào (ngữ cảnh)</title><circle class="n-blog n-orphan" cx="640" cy="79" r="7"/><text class="lbl" x="654" y="83" text-anchor="start">best-piercing-for-beginners</text></g>
+1.897 chữ · 0 trang link vào (ngữ cảnh)
+Liên kết với /piercing: Chỉ con → trụ</title><circle class="n-blog n-orphan" cx="29" cy="186" r="7"/><text class="lbl lbl-sm" x="42" y="190"><tspan x="42" dy="0">best-piercing-for-beginners</tspan></text></g>
 <g class="node"><title>/blog/do-piercings-hurt
 Do Piercings Hurt? Understanding the Pain of Piercing
-1.493 chữ · 0 trang link vào (ngữ cảnh)</title><circle class="n-blog n-orphan" cx="706" cy="145" r="7"/><text class="lbl" x="720" y="149" text-anchor="start">do-piercings-hurt</text></g>
-<g class="node"><title>/blog/do-cheek-piercings-hurt
-Do Cheek Piercings Hurt? A Comprehensive Guide to Pain, Healing, and Aftercare
-1.103 chữ · 0 trang link vào (ngữ cảnh)</title><circle class="n-blog n-orphan" cx="730" cy="235" r="7"/><text class="lbl" x="744" y="239" text-anchor="start">do-cheek-piercings-hurt</text></g>
-<g class="node"><title>/blog/oral-piercings
-What are Oral Piercings? Everything to Know About Oral Piercing
-965 chữ · 0 trang link vào (ngữ cảnh)</title><circle class="n-blog n-orphan" cx="706" cy="325" r="7"/><text class="lbl" x="720" y="329" text-anchor="start">oral-piercings</text></g>
-<g class="node"><title>/blog/oral-piercing-aftercare
-Oral Piercing Aftercare: A Complete Guide to Healing Your New Piercing
-1.493 chữ · 0 trang link vào (ngữ cảnh)</title><circle class="n-blog n-orphan" cx="640" cy="391" r="7"/><text class="lbl" x="654" y="395" text-anchor="start">oral-piercing-aftercare</text></g>
-<g class="node"><title>/blog/what-to-eat-tongue-piercing
-What to Eat After a Tongue Piercing: A Complete Food Guide
-1.241 chữ · 0 trang link vào (ngữ cảnh)</title><circle class="n-blog n-orphan" cx="550" cy="415" r="7"/><text class="lbl" x="550" y="437" text-anchor="middle">what-to-eat-tongue-piercing</text></g>
-<g class="node"><title>/blog/foods-after-piercings
-What to Eat After Getting a Piercing? Foods After Piercings
-1.395 chữ · 0 trang link vào (ngữ cảnh)</title><circle class="n-blog n-orphan" cx="460" cy="391" r="7"/><text class="lbl" x="446" y="395" text-anchor="end">foods-after-piercings</text></g>
+1.493 chữ · 0 trang link vào (ngữ cảnh)
+Liên kết với /piercing: Không link</title><circle class="n-blog n-orphan" cx="29" cy="222" r="7"/><text class="lbl lbl-sm" x="42" y="226"><tspan x="42" dy="0">do-piercings-hurt</tspan></text></g>
 <g class="node"><title>/blog/what-to-avoid-after-getting-a-piercing
 What to Avoid After Getting a Piercing? 7 Things You Need to Know
-1.048 chữ · 0 trang link vào (ngữ cảnh)</title><circle class="n-blog n-orphan" cx="394" cy="325" r="7"/><text class="lbl" x="380" y="329" text-anchor="end">what-to-avoid-after-getting-a-piercing</text></g>
+1.048 chữ · 0 trang link vào (ngữ cảnh)
+Liên kết với /piercing: Không link</title><circle class="n-blog n-orphan" cx="29" cy="258" r="7"/><text class="lbl lbl-sm" x="42" y="262"><tspan x="42" dy="0">what-to-avoid-after-</tspan><tspan x="42" dy="13">getting-a-piercing</tspan></text></g>
 <g class="node"><title>/blog/how-to-get-rid-of-piercing-bump
 How to Get Rid of Piercing Bumps: A Complete Guide to Clear and Healthy Piercings
-1.020 chữ · 0 trang link vào (ngữ cảnh)</title><circle class="n-blog n-orphan" cx="370" cy="235" r="7"/><text class="lbl" x="356" y="239" text-anchor="end">how-to-get-rid-of-piercing-bump</text></g>
+1.020 chữ · 0 trang link vào (ngữ cảnh)
+Liên kết với /piercing: Không link</title><circle class="n-blog n-orphan" cx="29" cy="294" r="7"/><text class="lbl lbl-sm" x="42" y="298"><tspan x="42" dy="0">how-to-get-rid-of-piercing-</tspan><tspan x="42" dy="13">bump</tspan></text></g>
+<g class="node"><title>/blog/foods-after-piercings
+What to Eat After Getting a Piercing? Foods After Piercings
+1.395 chữ · 0 trang link vào (ngữ cảnh)
+Liên kết với /piercing: Không link</title><circle class="n-blog n-orphan" cx="29" cy="330" r="7"/><text class="lbl lbl-sm" x="42" y="334"><tspan x="42" dy="0">foods-after-piercings</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · types of piercings</title><circle class="n-plan" cx="29" cy="366" r="7"/><text class="lbl lbl-sm lbl-plan" x="42" y="370"><tspan x="42" dy="0">types of piercings</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · how long does a piercing take to heal</title><circle class="n-plan" cx="29" cy="402" r="7"/><text class="lbl lbl-sm lbl-plan" x="42" y="406"><tspan x="42" dy="0">how long does a piercing</tspan><tspan x="42" dy="13">take to heal</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · infected piercing</title><circle class="n-plan" cx="29" cy="438" r="7"/><text class="lbl lbl-sm lbl-plan" x="42" y="442"><tspan x="42" dy="0">infected piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · piercing rejection</title><circle class="n-plan" cx="29" cy="474" r="7"/><text class="lbl lbl-sm lbl-plan" x="42" y="478"><tspan x="42" dy="0">piercing rejection</tspan></text></g>
+<rect class="grp" x="220" y="96" width="197" height="32" rx="6"/><text class="grp-t" x="230" y="112">Tai</text><text class="grp-n" x="230" y="124">0 đang có · 21 dự kiến</text>
+<g class="node"><title>CHƯA VIẾT · ear piercing san antonio</title><rect class="n-plan" x="227" y="143" width="14" height="14" rx="2"/><text class="lbl lbl-sm lbl-plan" x="247" y="154"><tspan x="247" dy="0">ear piercing san antonio ·</tspan><tspan x="247" dy="13">trang dịch vụ</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · ear piercings</title><circle class="n-plan" cx="234" cy="186" r="7"/><text class="lbl lbl-sm lbl-plan" x="247" y="190"><tspan x="247" dy="0">ear piercings</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · ear piercing men</title><circle class="n-plan" cx="234" cy="222" r="7"/><text class="lbl lbl-sm lbl-plan" x="247" y="226"><tspan x="247" dy="0">ear piercing men</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · baby ear piercing</title><circle class="n-plan" cx="234" cy="258" r="7"/><text class="lbl lbl-sm lbl-plan" x="247" y="262"><tspan x="247" dy="0">baby ear piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · second ear piercing</title><circle class="n-plan" cx="234" cy="294" r="7"/><text class="lbl lbl-sm lbl-plan" x="247" y="298"><tspan x="247" dy="0">second ear piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · most painful ear piercing chart</title><circle class="n-plan" cx="234" cy="330" r="7"/><text class="lbl lbl-sm lbl-plan" x="247" y="334"><tspan x="247" dy="0">most painful ear piercing</tspan><tspan x="247" dy="13">chart</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · lobe piercing</title><circle class="n-plan" cx="234" cy="366" r="7"/><text class="lbl lbl-sm lbl-plan" x="247" y="370"><tspan x="247" dy="0">lobe piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · cartilage piercing</title><circle class="n-plan" cx="234" cy="402" r="7"/><text class="lbl lbl-sm lbl-plan" x="247" y="406"><tspan x="247" dy="0">cartilage piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · helix piercing</title><circle class="n-plan" cx="234" cy="438" r="7"/><text class="lbl lbl-sm lbl-plan" x="247" y="442"><tspan x="247" dy="0">helix piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · double helix piercing</title><circle class="n-plan" cx="234" cy="474" r="7"/><text class="lbl lbl-sm lbl-plan" x="247" y="478"><tspan x="247" dy="0">double helix piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · forward helix piercing</title><circle class="n-plan" cx="234" cy="510" r="7"/><text class="lbl lbl-sm lbl-plan" x="247" y="514"><tspan x="247" dy="0">forward helix piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · conch piercing</title><circle class="n-plan" cx="234" cy="546" r="7"/><text class="lbl lbl-sm lbl-plan" x="247" y="550"><tspan x="247" dy="0">conch piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · daith piercing</title><circle class="n-plan" cx="234" cy="582" r="7"/><text class="lbl lbl-sm lbl-plan" x="247" y="586"><tspan x="247" dy="0">daith piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · rook piercing</title><circle class="n-plan" cx="234" cy="618" r="7"/><text class="lbl lbl-sm lbl-plan" x="247" y="622"><tspan x="247" dy="0">rook piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · what is a faux rook piercing</title><circle class="n-plan" cx="234" cy="654" r="7"/><text class="lbl lbl-sm lbl-plan" x="247" y="658"><tspan x="247" dy="0">what is a faux rook</tspan><tspan x="247" dy="13">piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · tragus piercing</title><circle class="n-plan" cx="234" cy="690" r="7"/><text class="lbl lbl-sm lbl-plan" x="247" y="694"><tspan x="247" dy="0">tragus piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · anti tragus piercing</title><circle class="n-plan" cx="234" cy="726" r="7"/><text class="lbl lbl-sm lbl-plan" x="247" y="730"><tspan x="247" dy="0">anti tragus piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · snug piercing</title><circle class="n-plan" cx="234" cy="762" r="7"/><text class="lbl lbl-sm lbl-plan" x="247" y="766"><tspan x="247" dy="0">snug piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · industrial piercing</title><circle class="n-plan" cx="234" cy="798" r="7"/><text class="lbl lbl-sm lbl-plan" x="247" y="802"><tspan x="247" dy="0">industrial piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · orbital piercing</title><circle class="n-plan" cx="234" cy="834" r="7"/><text class="lbl lbl-sm lbl-plan" x="247" y="838"><tspan x="247" dy="0">orbital piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · flat piercing</title><circle class="n-plan" cx="234" cy="870" r="7"/><text class="lbl lbl-sm lbl-plan" x="247" y="874"><tspan x="247" dy="0">flat piercing</tspan></text></g>
+<rect class="grp" x="425" y="96" width="197" height="32" rx="6"/><text class="grp-t" x="435" y="112">Mũi</text><text class="grp-n" x="435" y="124">0 đang có · 12 dự kiến</text>
+<g class="node"><title>CHƯA VIẾT · nose piercing</title><circle class="n-plan" cx="439" cy="150" r="7"/><text class="lbl lbl-sm lbl-plan" x="452" y="154"><tspan x="452" dy="0">nose piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · types of nose piercings</title><circle class="n-plan" cx="439" cy="186" r="7"/><text class="lbl lbl-sm lbl-plan" x="452" y="190"><tspan x="452" dy="0">types of nose piercings</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · nose piercing placement</title><circle class="n-plan" cx="439" cy="222" r="7"/><text class="lbl lbl-sm lbl-plan" x="452" y="226"><tspan x="452" dy="0">nose piercing placement</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · double nose piercing</title><circle class="n-plan" cx="439" cy="258" r="7"/><text class="lbl lbl-sm lbl-plan" x="452" y="262"><tspan x="452" dy="0">double nose piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · septum piercing</title><circle class="n-plan" cx="439" cy="294" r="7"/><text class="lbl lbl-sm lbl-plan" x="452" y="298"><tspan x="452" dy="0">septum piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · bridge piercing</title><circle class="n-plan" cx="439" cy="330" r="7"/><text class="lbl lbl-sm lbl-plan" x="452" y="334"><tspan x="452" dy="0">bridge piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · what gauge is a nose piercing</title><circle class="n-plan" cx="439" cy="366" r="7"/><text class="lbl lbl-sm lbl-plan" x="452" y="370"><tspan x="452" dy="0">what gauge is a nose</tspan><tspan x="452" dy="13">piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · how long does a nose piercing take to heal</title><circle class="n-plan" cx="439" cy="402" r="7"/><text class="lbl lbl-sm lbl-plan" x="452" y="406"><tspan x="452" dy="0">how long does a nose</tspan><tspan x="452" dy="13">piercing take to heal</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · when can i change my nose piercing</title><circle class="n-plan" cx="439" cy="438" r="7"/><text class="lbl lbl-sm lbl-plan" x="452" y="442"><tspan x="452" dy="0">when can i change my nose</tspan><tspan x="452" dy="13">piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · nose piercing bump</title><circle class="n-plan" cx="439" cy="474" r="7"/><text class="lbl lbl-sm lbl-plan" x="452" y="478"><tspan x="452" dy="0">nose piercing bump</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · how long does it take for a nose piercing to close</title><circle class="n-plan" cx="439" cy="510" r="7"/><text class="lbl lbl-sm lbl-plan" x="452" y="514"><tspan x="452" dy="0">how long does it take for a</tspan><tspan x="452" dy="13">nose piercing to close</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · how old do you have to be to get a nose piercing</title><circle class="n-plan" cx="439" cy="546" r="7"/><text class="lbl lbl-sm lbl-plan" x="452" y="550"><tspan x="452" dy="0">how old do you have to be</tspan><tspan x="452" dy="13">to get a nose piercing</tspan></text></g>
+<rect class="grp" x="630" y="96" width="197" height="32" rx="6"/><text class="grp-t" x="640" y="112">Miệng &amp; môi</text><text class="grp-n" x="640" y="124">5 đang có · 10 dự kiến</text>
+<g class="node"><title>/blog/oral-piercings
+What are Oral Piercings? Everything to Know About Oral Piercing
+965 chữ · 0 trang link vào (ngữ cảnh)
+Liên kết với /piercing: Không link</title><circle class="n-blog n-orphan" cx="644" cy="150" r="7"/><text class="lbl lbl-sm" x="657" y="154"><tspan x="657" dy="0">oral-piercings</tspan></text></g>
+<g class="node"><title>/blog/oral-piercing-aftercare
+Oral Piercing Aftercare: A Complete Guide to Healing Your New Piercing
+1.493 chữ · 0 trang link vào (ngữ cảnh)
+Liên kết với /piercing: Chỉ con → trụ</title><circle class="n-blog n-orphan" cx="644" cy="186" r="7"/><text class="lbl lbl-sm" x="657" y="190"><tspan x="657" dy="0">oral-piercing-aftercare</tspan></text></g>
+<g class="node"><title>/blog/what-to-eat-tongue-piercing
+What to Eat After a Tongue Piercing: A Complete Food Guide
+1.241 chữ · 0 trang link vào (ngữ cảnh)
+Liên kết với /piercing: Không link</title><circle class="n-blog n-orphan" cx="644" cy="222" r="7"/><text class="lbl lbl-sm" x="657" y="226"><tspan x="657" dy="0">what-to-eat-tongue-piercing</tspan></text></g>
 <g class="node"><title>/blog/angel-fangs-piercing
 Angel Fangs Piercing: Everything You Need to Know Before Getting Angel Fangs Piercing
-1.054 chữ · 0 trang link vào (ngữ cảnh)</title><circle class="n-blog n-orphan" cx="394" cy="145" r="7"/><text class="lbl" x="380" y="149" text-anchor="end">angel-fangs-piercing</text></g>
+1.054 chữ · 0 trang link vào (ngữ cảnh)
+Liên kết với /piercing: Không link</title><circle class="n-blog n-orphan" cx="644" cy="258" r="7"/><text class="lbl lbl-sm" x="657" y="262"><tspan x="657" dy="0">angel-fangs-piercing</tspan></text></g>
 <g class="node"><title>/blog/tooth-gem-aftercare
 Tooth Gem Aftercare: Complete Care Guide for Long-Lasting Sparkle
-897 chữ · 0 trang link vào (ngữ cảnh)</title><circle class="n-blog n-orphan" cx="460" cy="79" r="7"/><text class="lbl" x="446" y="83" text-anchor="end">tooth-gem-aftercare</text></g>
+897 chữ · 0 trang link vào (ngữ cảnh)
+Liên kết với /piercing: Không link</title><circle class="n-blog n-orphan" cx="644" cy="294" r="7"/><text class="lbl lbl-sm" x="657" y="298"><tspan x="657" dy="0">tooth-gem-aftercare</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · tongue piercing</title><circle class="n-plan" cx="644" cy="330" r="7"/><text class="lbl lbl-sm lbl-plan" x="657" y="334"><tspan x="657" dy="0">tongue piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · what is snake eyes piercing</title><circle class="n-plan" cx="644" cy="366" r="7"/><text class="lbl lbl-sm lbl-plan" x="657" y="370"><tspan x="657" dy="0">what is snake eyes piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · lip piercing</title><circle class="n-plan" cx="644" cy="402" r="7"/><text class="lbl lbl-sm lbl-plan" x="657" y="406"><tspan x="657" dy="0">lip piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · snake bite piercing</title><circle class="n-plan" cx="644" cy="438" r="7"/><text class="lbl lbl-sm lbl-plan" x="657" y="442"><tspan x="657" dy="0">snake bite piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · labret piercing</title><circle class="n-plan" cx="644" cy="474" r="7"/><text class="lbl lbl-sm lbl-plan" x="657" y="478"><tspan x="657" dy="0">labret piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · vertical labret piercing</title><circle class="n-plan" cx="644" cy="510" r="7"/><text class="lbl lbl-sm lbl-plan" x="657" y="514"><tspan x="657" dy="0">vertical labret piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · monroe piercing</title><circle class="n-plan" cx="644" cy="546" r="7"/><text class="lbl lbl-sm lbl-plan" x="657" y="550"><tspan x="657" dy="0">monroe piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · medusa piercing</title><circle class="n-plan" cx="644" cy="582" r="7"/><text class="lbl lbl-sm lbl-plan" x="657" y="586"><tspan x="657" dy="0">medusa piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · ashley lip piercing</title><circle class="n-plan" cx="644" cy="618" r="7"/><text class="lbl lbl-sm lbl-plan" x="657" y="622"><tspan x="657" dy="0">ashley lip piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · smiley piercing</title><circle class="n-plan" cx="644" cy="654" r="7"/><text class="lbl lbl-sm lbl-plan" x="657" y="658"><tspan x="657" dy="0">smiley piercing</tspan></text></g>
+<rect class="grp" x="835" y="96" width="197" height="32" rx="6"/><text class="grp-t" x="845" y="112">Mặt (lông mày, má)</text><text class="grp-n" x="845" y="124">1 đang có · 3 dự kiến</text>
+<g class="node"><title>/blog/do-cheek-piercings-hurt
+Do Cheek Piercings Hurt? A Comprehensive Guide to Pain, Healing, and Aftercare
+1.103 chữ · 0 trang link vào (ngữ cảnh)
+Liên kết với /piercing: Không link</title><circle class="n-blog n-orphan" cx="849" cy="150" r="7"/><text class="lbl lbl-sm" x="862" y="154"><tspan x="862" dy="0">do-cheek-piercings-hurt</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · eyebrow piercing</title><circle class="n-plan" cx="849" cy="186" r="7"/><text class="lbl lbl-sm lbl-plan" x="862" y="190"><tspan x="862" dy="0">eyebrow piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · anti eyebrow piercing</title><circle class="n-plan" cx="849" cy="222" r="7"/><text class="lbl lbl-sm lbl-plan" x="862" y="226"><tspan x="862" dy="0">anti eyebrow piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · cheek piercing</title><circle class="n-plan" cx="849" cy="258" r="7"/><text class="lbl lbl-sm lbl-plan" x="862" y="262"><tspan x="862" dy="0">cheek piercing</tspan></text></g>
+<rect class="grp" x="1040" y="96" width="197" height="32" rx="6"/><text class="grp-t" x="1050" y="112">Thân (rốn, ngực, dermal)</text><text class="grp-n" x="1050" y="124">0 đang có · 8 dự kiến</text>
+<g class="node"><title>CHƯA VIẾT · belly button piercing</title><circle class="n-plan" cx="1054" cy="150" r="7"/><text class="lbl lbl-sm lbl-plan" x="1067" y="154"><tspan x="1067" dy="0">belly button piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · belly button piercing anatomy</title><circle class="n-plan" cx="1054" cy="186" r="7"/><text class="lbl lbl-sm lbl-plan" x="1067" y="190"><tspan x="1067" dy="0">belly button piercing</tspan><tspan x="1067" dy="13">anatomy</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · rejected belly button piercing</title><circle class="n-plan" cx="1054" cy="222" r="7"/><text class="lbl lbl-sm lbl-plan" x="1067" y="226"><tspan x="1067" dy="0">rejected belly button</tspan><tspan x="1067" dy="13">piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · what is a floating navel piercing</title><circle class="n-plan" cx="1054" cy="258" r="7"/><text class="lbl lbl-sm lbl-plan" x="1067" y="262"><tspan x="1067" dy="0">what is a floating navel</tspan><tspan x="1067" dy="13">piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · nipple piercing</title><circle class="n-plan" cx="1054" cy="294" r="7"/><text class="lbl lbl-sm lbl-plan" x="1067" y="298"><tspan x="1067" dy="0">nipple piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · dermal piercing</title><circle class="n-plan" cx="1054" cy="330" r="7"/><text class="lbl lbl-sm lbl-plan" x="1067" y="334"><tspan x="1067" dy="0">dermal piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · back dermal piercing</title><circle class="n-plan" cx="1054" cy="366" r="7"/><text class="lbl lbl-sm lbl-plan" x="1067" y="370"><tspan x="1067" dy="0">back dermal piercing</tspan></text></g>
+<g class="node"><title>CHƯA VIẾT · surface piercing</title><circle class="n-plan" cx="1054" cy="402" r="7"/><text class="lbl lbl-sm lbl-plan" x="1067" y="406"><tspan x="1067" dy="0">surface piercing</tspan></text></g>
 <g class="node"><title>/piercing
 TATTOO AND BODY PIERCING | IN SAN ANTONIO TEXAS
-2.624 chữ · 6 trang link vào (ngữ cảnh)</title><rect class="pillar" x="475" y="213" width="150" height="44" rx="8"/><text class="pl-k" x="550" y="230" text-anchor="middle">TRỤ</text><text class="pl-t" x="550" y="247" text-anchor="middle">/piercing</text></g>
+2.624 chữ · 6 trang link vào (ngữ cảnh)</title><rect class="pillar" x="545" y="18" width="170" height="44" rx="8"/><text class="pl-k" x="630" y="35" text-anchor="middle">TRỤ</text><text class="pl-t" x="630" y="52" text-anchor="middle">/piercing</text></g>
 </svg></div>
-  <ul class="notes"><li><b>Đây là đảo cô lập.</b> 12 bài blog và <code>/piercing</code> không có link nào trong thân bài nối với nhau. Chúng chỉ chạm nhau qua khối “bài liên quan” và trang danh mục <code>/blog/piercing</code>.</li><li>Chỉ 3/12 bài link lên <code>/piercing</code>. Trang <code>/piercing</code> có <b>0 link</b> trong thân trang.</li><li>Không bài piercing nào link về trang chủ hay cụm tattoo. Từ ngoài cụm chỉ có 3 link vào: trang chủ, about-us và hồ sơ thợ Nicole.</li></ul>
-  <details><summary>Bảng URL của cụm</summary><table><thead><tr><th>URL</th><th>Vai trò</th><th>Số chữ</th><th>Liên kết với trụ</th><th>Link vào*</th><th>Link ra cụm khác</th></tr></thead><tbody><tr><td><a href="https://hyperinkers.com/piercing" target="_blank" rel="noopener"><code>/piercing</code></a></td><td>Trụ</td><td class="num">2.624</td><td>—</td><td class="num">6</td><td class="small">—</td></tr><tr><td><a href="https://hyperinkers.com/blog/piercing-placements" target="_blank" rel="noopener"><code>/blog/piercing-placements</code></a></td><td>Hub phụ</td><td class="num">3.246</td><td>Chỉ con → trụ</td><td class="num bad">0</td><td class="small">—</td></tr><tr><td><a href="https://hyperinkers.com/blog/best-piercing-for-beginners" target="_blank" rel="noopener"><code>/blog/best-piercing-for-beginners</code></a></td><td>Con</td><td class="num">1.897</td><td>Chỉ con → trụ</td><td class="num bad">0</td><td class="small">—</td></tr><tr><td><a href="https://hyperinkers.com/blog/do-piercings-hurt" target="_blank" rel="noopener"><code>/blog/do-piercings-hurt</code></a></td><td>Con</td><td class="num">1.493</td><td>Không link</td><td class="num bad">0</td><td class="small">—</td></tr><tr><td><a href="https://hyperinkers.com/blog/do-cheek-piercings-hurt" target="_blank" rel="noopener"><code>/blog/do-cheek-piercings-hurt</code></a></td><td>Con</td><td class="num">1.103</td><td>Không link</td><td class="num bad">0</td><td class="small">—</td></tr><tr><td><a href="https://hyperinkers.com/blog/oral-piercings" target="_blank" rel="noopener"><code>/blog/oral-piercings</code></a></td><td>Con</td><td class="num">965</td><td>Không link</td><td class="num bad">0</td><td class="small">—</td></tr><tr><td><a href="https://hyperinkers.com/blog/oral-piercing-aftercare" target="_blank" rel="noopener"><code>/blog/oral-piercing-aftercare</code></a></td><td>Con</td><td class="num">1.493</td><td>Chỉ con → trụ</td><td class="num bad">0</td><td class="small">—</td></tr><tr><td><a href="https://hyperinkers.com/blog/what-to-eat-tongue-piercing" target="_blank" rel="noopener"><code>/blog/what-to-eat-tongue-piercing</code></a></td><td>Con</td><td class="num">1.241</td><td>Không link</td><td class="num bad">0</td><td class="small">—</td></tr><tr><td><a href="https://hyperinkers.com/blog/foods-after-piercings" target="_blank" rel="noopener"><code>/blog/foods-after-piercings</code></a></td><td>Con</td><td class="num">1.395</td><td>Không link</td><td class="num bad">0</td><td class="small">—</td></tr><tr><td><a href="https://hyperinkers.com/blog/what-to-avoid-after-getting-a-piercing" target="_blank" rel="noopener"><code>/blog/what-to-avoid-after-getting-a-piercing</code></a></td><td>Con</td><td class="num">1.048</td><td>Không link</td><td class="num bad">0</td><td class="small">—</td></tr><tr><td><a href="https://hyperinkers.com/blog/how-to-get-rid-of-piercing-bump" target="_blank" rel="noopener"><code>/blog/how-to-get-rid-of-piercing-bump</code></a></td><td>Con</td><td class="num">1.020</td><td>Không link</td><td class="num bad">0</td><td class="small">—</td></tr><tr><td><a href="https://hyperinkers.com/blog/angel-fangs-piercing" target="_blank" rel="noopener"><code>/blog/angel-fangs-piercing</code></a></td><td>Con</td><td class="num">1.054</td><td>Không link</td><td class="num bad">0</td><td class="small">—</td></tr><tr><td><a href="https://hyperinkers.com/blog/tooth-gem-aftercare" target="_blank" rel="noopener"><code>/blog/tooth-gem-aftercare</code></a></td><td>Con</td><td class="num">897</td><td>Không link</td><td class="num bad">0</td><td class="small">—</td></tr></tbody></table></details>
+  <ul class="notes"><li><b>Đây là đảo cô lập.</b> 12 bài blog và <code>/piercing</code> không có link nào trong thân bài nối với nhau. Chúng chỉ chạm nhau qua khối “bài liên quan” và trang danh mục <code>/blog/piercing</code>.</li><li>Chỉ 3/12 bài link lên <code>/piercing</code>. Trang <code>/piercing</code> có <b>0 link</b> trong thân trang.</li><li>Không bài piercing nào link về trang chủ hay cụm tattoo. Từ ngoài cụm chỉ có 3 link vào: trang chủ, about-us và hồ sơ thợ Nicole.</li><li><b>58 bài dự kiến</b> sẽ đưa cụm lên 71 URL, lớn nhất site. Vì vậy cụm được vẽ dạng cây, chia 6 nhóm theo vùng cơ thể. Riêng Tai (21 bài) và Mũi (12 bài) hiện chưa có bài nào.</li><li><i>ear piercing san antonio</i> (ô vuông) là key có ý định tìm dịch vụ, nên làm trang dịch vụ chứ không viết thành bài blog. Các bài về tai sẽ link về trang này.</li><li>Nên sửa tình trạng cô lập trước khi viết thêm: <code>/piercing</code> link xuống các nhóm, và mỗi bài link lên trụ.</li></ul>
+  <details><summary>Bảng URL của cụm</summary><table><thead><tr><th>URL</th><th>Vai trò</th><th>Số chữ</th><th>Liên kết với trụ</th><th>Link vào*</th><th>Link ra cụm khác</th></tr></thead><tbody><tr><td><a href="https://hyperinkers.com/piercing" target="_blank" rel="noopener"><code>/piercing</code></a></td><td>Trụ</td><td class="num">2.624</td><td>—</td><td class="num">6</td><td class="small">—</td></tr><tr><td><a href="https://hyperinkers.com/blog/piercing-placements" target="_blank" rel="noopener"><code>/blog/piercing-placements</code></a></td><td>Hub phụ</td><td class="num">3.246</td><td>Chỉ con → trụ</td><td class="num bad">0</td><td class="small">—</td></tr><tr><td><a href="https://hyperinkers.com/blog/best-piercing-for-beginners" target="_blank" rel="noopener"><code>/blog/best-piercing-for-beginners</code></a></td><td>Con</td><td class="num">1.897</td><td>Chỉ con → trụ</td><td class="num bad">0</td><td class="small">—</td></tr><tr><td><a href="https://hyperinkers.com/blog/do-piercings-hurt" target="_blank" rel="noopener"><code>/blog/do-piercings-hurt</code></a></td><td>Con</td><td class="num">1.493</td><td>Không link</td><td class="num bad">0</td><td class="small">—</td></tr><tr><td><a href="https://hyperinkers.com/blog/do-cheek-piercings-hurt" target="_blank" rel="noopener"><code>/blog/do-cheek-piercings-hurt</code></a></td><td>Con</td><td class="num">1.103</td><td>Không link</td><td class="num bad">0</td><td class="small">—</td></tr><tr><td><a href="https://hyperinkers.com/blog/oral-piercings" target="_blank" rel="noopener"><code>/blog/oral-piercings</code></a></td><td>Con</td><td class="num">965</td><td>Không link</td><td class="num bad">0</td><td class="small">—</td></tr><tr><td><a href="https://hyperinkers.com/blog/oral-piercing-aftercare" target="_blank" rel="noopener"><code>/blog/oral-piercing-aftercare</code></a></td><td>Con</td><td class="num">1.493</td><td>Chỉ con → trụ</td><td class="num bad">0</td><td class="small">—</td></tr><tr><td><a href="https://hyperinkers.com/blog/what-to-eat-tongue-piercing" target="_blank" rel="noopener"><code>/blog/what-to-eat-tongue-piercing</code></a></td><td>Con</td><td class="num">1.241</td><td>Không link</td><td class="num bad">0</td><td class="small">—</td></tr><tr><td><a href="https://hyperinkers.com/blog/foods-after-piercings" target="_blank" rel="noopener"><code>/blog/foods-after-piercings</code></a></td><td>Con</td><td class="num">1.395</td><td>Không link</td><td class="num bad">0</td><td class="small">—</td></tr><tr><td><a href="https://hyperinkers.com/blog/what-to-avoid-after-getting-a-piercing" target="_blank" rel="noopener"><code>/blog/what-to-avoid-after-getting-a-piercing</code></a></td><td>Con</td><td class="num">1.048</td><td>Không link</td><td class="num bad">0</td><td class="small">—</td></tr><tr><td><a href="https://hyperinkers.com/blog/how-to-get-rid-of-piercing-bump" target="_blank" rel="noopener"><code>/blog/how-to-get-rid-of-piercing-bump</code></a></td><td>Con</td><td class="num">1.020</td><td>Không link</td><td class="num bad">0</td><td class="small">—</td></tr><tr><td><a href="https://hyperinkers.com/blog/angel-fangs-piercing" target="_blank" rel="noopener"><code>/blog/angel-fangs-piercing</code></a></td><td>Con</td><td class="num">1.054</td><td>Không link</td><td class="num bad">0</td><td class="small">—</td></tr><tr><td><a href="https://hyperinkers.com/blog/tooth-gem-aftercare" target="_blank" rel="noopener"><code>/blog/tooth-gem-aftercare</code></a></td><td>Con</td><td class="num">897</td><td>Không link</td><td class="num bad">0</td><td class="small">—</td></tr><tr class="row-plan"><td>types of piercings</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Chung &amp; chăm sóc</td></tr><tr class="row-plan"><td>how long does a piercing take to heal</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Chung &amp; chăm sóc</td></tr><tr class="row-plan"><td>infected piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Chung &amp; chăm sóc</td></tr><tr class="row-plan"><td>piercing rejection</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Chung &amp; chăm sóc</td></tr><tr class="row-plan"><td>ear piercing san antonio</td><td>Chưa viết · trang dịch vụ</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Tai</td></tr><tr class="row-plan"><td>ear piercings</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Tai</td></tr><tr class="row-plan"><td>ear piercing men</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Tai</td></tr><tr class="row-plan"><td>baby ear piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Tai</td></tr><tr class="row-plan"><td>second ear piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Tai</td></tr><tr class="row-plan"><td>most painful ear piercing chart</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Tai</td></tr><tr class="row-plan"><td>lobe piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Tai</td></tr><tr class="row-plan"><td>cartilage piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Tai</td></tr><tr class="row-plan"><td>helix piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Tai</td></tr><tr class="row-plan"><td>double helix piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Tai</td></tr><tr class="row-plan"><td>forward helix piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Tai</td></tr><tr class="row-plan"><td>conch piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Tai</td></tr><tr class="row-plan"><td>daith piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Tai</td></tr><tr class="row-plan"><td>rook piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Tai</td></tr><tr class="row-plan"><td>what is a faux rook piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Tai</td></tr><tr class="row-plan"><td>tragus piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Tai</td></tr><tr class="row-plan"><td>anti tragus piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Tai</td></tr><tr class="row-plan"><td>snug piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Tai</td></tr><tr class="row-plan"><td>industrial piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Tai</td></tr><tr class="row-plan"><td>orbital piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Tai</td></tr><tr class="row-plan"><td>flat piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Tai</td></tr><tr class="row-plan"><td>nose piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Mũi</td></tr><tr class="row-plan"><td>types of nose piercings</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Mũi</td></tr><tr class="row-plan"><td>nose piercing placement</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Mũi</td></tr><tr class="row-plan"><td>double nose piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Mũi</td></tr><tr class="row-plan"><td>septum piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Mũi</td></tr><tr class="row-plan"><td>bridge piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Mũi</td></tr><tr class="row-plan"><td>what gauge is a nose piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Mũi</td></tr><tr class="row-plan"><td>how long does a nose piercing take to heal</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Mũi</td></tr><tr class="row-plan"><td>when can i change my nose piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Mũi</td></tr><tr class="row-plan"><td>nose piercing bump</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Mũi</td></tr><tr class="row-plan"><td>how long does it take for a nose piercing to close</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Mũi</td></tr><tr class="row-plan"><td>how old do you have to be to get a nose piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Mũi</td></tr><tr class="row-plan"><td>tongue piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Miệng &amp; môi</td></tr><tr class="row-plan"><td>what is snake eyes piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Miệng &amp; môi</td></tr><tr class="row-plan"><td>lip piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Miệng &amp; môi</td></tr><tr class="row-plan"><td>snake bite piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Miệng &amp; môi</td></tr><tr class="row-plan"><td>labret piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Miệng &amp; môi</td></tr><tr class="row-plan"><td>vertical labret piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Miệng &amp; môi</td></tr><tr class="row-plan"><td>monroe piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Miệng &amp; môi</td></tr><tr class="row-plan"><td>medusa piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Miệng &amp; môi</td></tr><tr class="row-plan"><td>ashley lip piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Miệng &amp; môi</td></tr><tr class="row-plan"><td>smiley piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Miệng &amp; môi</td></tr><tr class="row-plan"><td>eyebrow piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Mặt (lông mày, má)</td></tr><tr class="row-plan"><td>anti eyebrow piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Mặt (lông mày, má)</td></tr><tr class="row-plan"><td>cheek piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Mặt (lông mày, má)</td></tr><tr class="row-plan"><td>belly button piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Thân (rốn, ngực, dermal)</td></tr><tr class="row-plan"><td>belly button piercing anatomy</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Thân (rốn, ngực, dermal)</td></tr><tr class="row-plan"><td>rejected belly button piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Thân (rốn, ngực, dermal)</td></tr><tr class="row-plan"><td>what is a floating navel piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Thân (rốn, ngực, dermal)</td></tr><tr class="row-plan"><td>nipple piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Thân (rốn, ngực, dermal)</td></tr><tr class="row-plan"><td>dermal piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Thân (rốn, ngực, dermal)</td></tr><tr class="row-plan"><td>back dermal piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Thân (rốn, ngực, dermal)</td></tr><tr class="row-plan"><td>surface piercing</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small">Thân (rốn, ngực, dermal)</td></tr></tbody></table></details>
 </div></section>
 <section id="c-place"><div class="wrap">
   <p class="sec-tag">CỤM 06 · BLOG</p>
   <h2 class="sec">Vị trí xăm &amp; mức đau</h2>
   <p class="sec-sub">Intent: <b>{body part} tattoo placement / tattoo pain chart</b></p>
   <div class="meta-row"><span class="chip"><b>23</b> URL</span><span class="chip"><b>53.278</b> chữ</span><span class="chip"><b>19/22</b> con nối hai chiều với trụ</span></div>
-  <div class="diagram"><svg viewBox="0 0 1100 610" role="img" aria-label="Sơ đồ cụm Vị trí xăm &amp; mức đau">
-<line class="e-peer" x1="685" y1="95" x2="323" y2="201"/>
-<line class="e-peer" x1="685" y1="95" x2="739" y2="141"/>
-<line class="e-peer" x1="685" y1="95" x2="480" y2="65"/>
-<line class="e-peer" x1="685" y1="95" x2="777" y2="201"/>
-<line class="e-peer" x1="739" y1="141" x2="303" y2="341"/>
-<line class="e-peer" x1="739" y1="141" x2="323" y2="409"/>
-<line class="e-peer" x1="739" y1="141" x2="550" y2="555"/>
-<line class="e-peer" x1="739" y1="141" x2="480" y2="545"/>
-<line class="e-peer" x1="777" y1="201" x2="797" y2="269"/>
-<line class="e-peer" x1="777" y1="201" x2="797" y2="341"/>
-<line class="e-peer" x1="797" y1="269" x2="777" y2="201"/>
-<line class="e-peer" x1="797" y1="341" x2="777" y2="409"/>
-<line class="e-peer" x1="797" y1="341" x2="739" y2="141"/>
-<line class="e-peer" x1="797" y1="341" x2="777" y2="201"/>
-<line class="e-peer" x1="777" y1="409" x2="797" y2="341"/>
-<line class="e-peer" x1="777" y1="409" x2="739" y2="469"/>
-<line class="e-peer" x1="739" y1="469" x2="777" y2="409"/>
-<line class="e-peer" x1="685" y1="515" x2="620" y2="545"/>
-<line class="e-peer" x1="685" y1="515" x2="415" y2="515"/>
-<line class="e-peer" x1="685" y1="515" x2="777" y2="201"/>
-<line class="e-peer" x1="620" y1="545" x2="685" y2="515"/>
-<line class="e-peer" x1="620" y1="545" x2="550" y2="555"/>
-<line class="e-peer" x1="550" y1="555" x2="739" y2="141"/>
-<line class="e-peer" x1="480" y1="545" x2="620" y2="545"/>
-<line class="e-peer" x1="480" y1="545" x2="739" y2="141"/>
-<line class="e-peer" x1="480" y1="545" x2="620" y2="65"/>
-<line class="e-peer" x1="415" y1="515" x2="685" y2="515"/>
-<line class="e-peer" x1="415" y1="515" x2="361" y2="469"/>
-<line class="e-peer" x1="415" y1="515" x2="480" y2="545"/>
-<line class="e-peer" x1="361" y1="469" x2="415" y2="515"/>
-<line class="e-peer" x1="361" y1="469" x2="323" y2="409"/>
-<line class="e-peer" x1="323" y1="409" x2="480" y2="65"/>
-<line class="e-peer" x1="323" y1="409" x2="739" y2="141"/>
-<line class="e-peer" x1="303" y1="341" x2="739" y2="141"/>
-<line class="e-peer" x1="303" y1="341" x2="303" y2="269"/>
-<line class="e-peer" x1="303" y1="269" x2="323" y2="201"/>
-<line class="e-peer" x1="303" y1="269" x2="739" y2="141"/>
-<line class="e-peer" x1="323" y1="201" x2="415" y2="95"/>
-<line class="e-peer" x1="323" y1="201" x2="303" y2="269"/>
-<line class="e-peer" x1="323" y1="201" x2="361" y2="141"/>
-<line class="e-peer" x1="361" y1="141" x2="739" y2="141"/>
-<line class="e-peer" x1="361" y1="141" x2="415" y2="95"/>
-<line class="e-peer" x1="415" y1="95" x2="323" y2="201"/>
-<line class="e-peer" x1="415" y1="95" x2="361" y2="141"/>
-<line class="e-peer" x1="480" y1="65" x2="797" y2="341"/>
-<line class="e-peer" x1="480" y1="65" x2="323" y2="409"/>
-<line class="e-both" x1="550" y1="305" x2="550" y2="55"/>
-<line class="e-none" x1="550" y1="305" x2="620" y2="65"/>
-<line class="e-both" x1="550" y1="305" x2="685" y2="95"/>
-<line class="e-both" x1="550" y1="305" x2="739" y2="141"/>
-<line class="e-both" x1="550" y1="305" x2="777" y2="201"/>
-<line class="e-both" x1="550" y1="305" x2="797" y2="269"/>
-<line class="e-both" x1="550" y1="305" x2="797" y2="341"/>
-<line class="e-both" x1="550" y1="305" x2="777" y2="409"/>
-<line class="e-both" x1="550" y1="305" x2="739" y2="469"/>
-<line class="e-both" x1="550" y1="305" x2="685" y2="515"/>
-<line class="e-both" x1="550" y1="305" x2="620" y2="545"/>
-<line class="e-both" x1="550" y1="305" x2="550" y2="555"/>
-<line class="e-both" x1="550" y1="305" x2="480" y2="545"/>
-<line class="e-both" x1="550" y1="305" x2="415" y2="515"/>
-<line class="e-both" x1="550" y1="305" x2="361" y2="469"/>
-<line class="e-both" x1="550" y1="305" x2="323" y2="409"/>
-<line class="e-both" x1="550" y1="305" x2="303" y2="341"/>
-<line class="e-down" x1="550" y1="305" x2="303" y2="269"/>
-<line class="e-both" x1="550" y1="305" x2="323" y2="201"/>
-<line class="e-both" x1="550" y1="305" x2="361" y2="141"/>
-<line class="e-both" x1="550" y1="305" x2="415" y2="95"/>
-<line class="e-up" x1="550" y1="305" x2="480" y2="65"/>
+  <div class="diagram"><svg viewBox="0 0 1100 626" role="img" aria-label="Sơ đồ cụm Vị trí xăm &amp; mức đau">
+<line class="e-peer" x1="689" y1="96" x2="785" y2="206"/>
+<line class="e-peer" x1="689" y1="96" x2="315" y2="206"/>
+<line class="e-peer" x1="689" y1="96" x2="477" y2="65"/>
+<line class="e-peer" x1="689" y1="96" x2="745" y2="144"/>
+<line class="e-peer" x1="745" y1="144" x2="295" y2="350"/>
+<line class="e-peer" x1="745" y1="144" x2="550" y2="571"/>
+<line class="e-peer" x1="745" y1="144" x2="477" y2="561"/>
+<line class="e-peer" x1="745" y1="144" x2="315" y2="420"/>
+<line class="e-peer" x1="785" y1="206" x2="805" y2="350"/>
+<line class="e-peer" x1="785" y1="206" x2="805" y2="276"/>
+<line class="e-peer" x1="805" y1="276" x2="785" y2="206"/>
+<line class="e-peer" x1="805" y1="350" x2="745" y2="144"/>
+<line class="e-peer" x1="805" y1="350" x2="785" y2="206"/>
+<line class="e-peer" x1="805" y1="350" x2="785" y2="420"/>
+<line class="e-peer" x1="785" y1="420" x2="805" y2="350"/>
+<line class="e-peer" x1="785" y1="420" x2="745" y2="482"/>
+<line class="e-peer" x1="745" y1="482" x2="785" y2="420"/>
+<line class="e-peer" x1="689" y1="530" x2="785" y2="206"/>
+<line class="e-peer" x1="689" y1="530" x2="411" y2="530"/>
+<line class="e-peer" x1="689" y1="530" x2="623" y2="561"/>
+<line class="e-peer" x1="623" y1="561" x2="689" y2="530"/>
+<line class="e-peer" x1="623" y1="561" x2="550" y2="571"/>
+<line class="e-peer" x1="550" y1="571" x2="745" y2="144"/>
+<line class="e-peer" x1="477" y1="561" x2="745" y2="144"/>
+<line class="e-peer" x1="477" y1="561" x2="623" y2="65"/>
+<line class="e-peer" x1="477" y1="561" x2="623" y2="561"/>
+<line class="e-peer" x1="411" y1="530" x2="689" y2="530"/>
+<line class="e-peer" x1="411" y1="530" x2="355" y2="482"/>
+<line class="e-peer" x1="411" y1="530" x2="477" y2="561"/>
+<line class="e-peer" x1="355" y1="482" x2="315" y2="420"/>
+<line class="e-peer" x1="355" y1="482" x2="411" y2="530"/>
+<line class="e-peer" x1="315" y1="420" x2="745" y2="144"/>
+<line class="e-peer" x1="315" y1="420" x2="477" y2="65"/>
+<line class="e-peer" x1="295" y1="350" x2="745" y2="144"/>
+<line class="e-peer" x1="295" y1="350" x2="295" y2="276"/>
+<line class="e-peer" x1="295" y1="276" x2="315" y2="206"/>
+<line class="e-peer" x1="295" y1="276" x2="745" y2="144"/>
+<line class="e-peer" x1="315" y1="206" x2="295" y2="276"/>
+<line class="e-peer" x1="315" y1="206" x2="355" y2="144"/>
+<line class="e-peer" x1="315" y1="206" x2="411" y2="96"/>
+<line class="e-peer" x1="355" y1="144" x2="745" y2="144"/>
+<line class="e-peer" x1="355" y1="144" x2="411" y2="96"/>
+<line class="e-peer" x1="411" y1="96" x2="315" y2="206"/>
+<line class="e-peer" x1="411" y1="96" x2="355" y2="144"/>
+<line class="e-peer" x1="477" y1="65" x2="315" y2="420"/>
+<line class="e-peer" x1="477" y1="65" x2="805" y2="350"/>
+<line class="e-both" x1="550" y1="313" x2="550" y2="55"/>
+<line class="e-none" x1="550" y1="313" x2="623" y2="65"/>
+<line class="e-both" x1="550" y1="313" x2="689" y2="96"/>
+<line class="e-both" x1="550" y1="313" x2="745" y2="144"/>
+<line class="e-both" x1="550" y1="313" x2="785" y2="206"/>
+<line class="e-both" x1="550" y1="313" x2="805" y2="276"/>
+<line class="e-both" x1="550" y1="313" x2="805" y2="350"/>
+<line class="e-both" x1="550" y1="313" x2="785" y2="420"/>
+<line class="e-both" x1="550" y1="313" x2="745" y2="482"/>
+<line class="e-both" x1="550" y1="313" x2="689" y2="530"/>
+<line class="e-both" x1="550" y1="313" x2="623" y2="561"/>
+<line class="e-both" x1="550" y1="313" x2="550" y2="571"/>
+<line class="e-both" x1="550" y1="313" x2="477" y2="561"/>
+<line class="e-both" x1="550" y1="313" x2="411" y2="530"/>
+<line class="e-both" x1="550" y1="313" x2="355" y2="482"/>
+<line class="e-both" x1="550" y1="313" x2="315" y2="420"/>
+<line class="e-both" x1="550" y1="313" x2="295" y2="350"/>
+<line class="e-down" x1="550" y1="313" x2="295" y2="276"/>
+<line class="e-both" x1="550" y1="313" x2="315" y2="206"/>
+<line class="e-both" x1="550" y1="313" x2="355" y2="144"/>
+<line class="e-both" x1="550" y1="313" x2="411" y2="96"/>
+<line class="e-up" x1="550" y1="313" x2="477" y2="65"/>
 <g class="node"><title>/blog/tattoo-pain-chart
 Tattoo Pain Chart: Pain Levels from the Most to Least Painful Areas
 5.044 chữ · 25 trang link vào (ngữ cảnh)</title><circle class="n-sub" cx="550" cy="55" r="11"/><text class="lbl" x="550" y="41" text-anchor="middle">tattoo-pain-chart</text></g>
 <g class="node"><title>/blog/how-to-make-a-tattoo-not-hurt
 Does getting a tattoo hurt? How to make a tattoo not hurt during before, during and after 
-1.733 chữ · 3 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="620" cy="65" r="7"/><text class="lbl" x="634" y="69" text-anchor="start">how-to-make-a-tattoo-not-hurt</text></g>
+1.733 chữ · 3 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="623" cy="65" r="7"/><text class="lbl" x="637" y="69" text-anchor="start">how-to-make-a-tattoo-not-hurt</text></g>
 <g class="node"><title>/blog/where-is-the-best-spot-to-get-a-tattoo
 Where is the Best Spot to Get a Tattoo? Your Ultimate Placement Guide
-1.690 chữ · 1 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="685" cy="95" r="7"/><text class="lbl" x="699" y="99" text-anchor="start">where-is-the-best-spot-to-get-a-tattoo</text></g>
+1.690 chữ · 1 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="689" cy="96" r="7"/><text class="lbl" x="703" y="100" text-anchor="start">where-is-the-best-spot-to-get-a-tattoo</text></g>
 <g class="node"><title>/blog/hidden-tattoo-placement
 20+ Best Hidden Tattoo Placement for Your Discreet Ink
-3.189 chữ · 9 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="739" cy="141" r="7"/><text class="lbl" x="753" y="145" text-anchor="start">hidden</text></g>
+3.189 chữ · 9 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="745" cy="144" r="7"/><text class="lbl" x="759" y="148" text-anchor="start">hidden</text></g>
 <g class="node"><title>/blog/arm-tattoo-placement
 Choosing the Best Arm Tattoo Placement: Ultimate Guide
-3.037 chữ · 6 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="777" cy="201" r="7"/><text class="lbl" x="791" y="205" text-anchor="start">arm</text></g>
+3.037 chữ · 6 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="785" cy="206" r="7"/><text class="lbl" x="799" y="210" text-anchor="start">arm</text></g>
 <g class="node"><title>/blog/sleeve-tattoo-placement
 Sleeve Tattoo: Placement, Design, Considerations, Tips, and Ideas
-2.265 chữ · 3 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="797" cy="269" r="7"/><text class="lbl" x="811" y="273" text-anchor="start">sleeve</text></g>
+2.265 chữ · 3 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="805" cy="276" r="7"/><text class="lbl" x="819" y="280" text-anchor="start">sleeve</text></g>
 <g class="node"><title>/blog/wrist-tattoo-placement
 Best Wrist Tattoo Placement: Ideas, Pain, and Healing Tips
-1.667 chữ · 5 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="797" cy="341" r="7"/><text class="lbl" x="811" y="345" text-anchor="start">wrist</text></g>
+1.667 chữ · 5 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="805" cy="350" r="7"/><text class="lbl" x="819" y="354" text-anchor="start">wrist</text></g>
 <g class="node"><title>/blog/hand-tattoo-placement
 A Comprehensive Guide to Hand Tattoo Placement
-2.014 chữ · 5 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="777" cy="409" r="7"/><text class="lbl" x="791" y="413" text-anchor="start">hand</text></g>
+2.014 chữ · 5 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="785" cy="420" r="7"/><text class="lbl" x="799" y="424" text-anchor="start">hand</text></g>
 <g class="node"><title>/blog/finger-tattoo-placement
 Finger Tattoo Placement: Everything You Need To Know
-1.544 chữ · 2 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="739" cy="469" r="7"/><text class="lbl" x="753" y="473" text-anchor="start">finger</text></g>
+1.544 chữ · 2 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="745" cy="482" r="7"/><text class="lbl" x="759" y="486" text-anchor="start">finger</text></g>
 <g class="node"><title>/blog/shoulder-tattoo-placement
 Shoulder Tattoos: Placement, Factors, Gender, Aftercare, Symbolism, and Ideas
-2.536 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="685" cy="515" r="7"/><text class="lbl" x="699" y="519" text-anchor="start">shoulder</text></g>
+2.536 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="689" cy="530" r="7"/><text class="lbl" x="703" y="534" text-anchor="start">shoulder</text></g>
 <g class="node"><title>/blog/chest-tattoo-placement
 The Complete Guide to Chest Tattoo Placement: Ideas, Pain Levels &amp; Meanings
-1.956 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="620" cy="545" r="7"/><text class="lbl" x="634" y="549" text-anchor="start">chest</text></g>
+1.956 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="623" cy="561" r="7"/><text class="lbl" x="637" y="565" text-anchor="start">chest</text></g>
 <g class="node"><title>/blog/sternum-tattoo-placement
 Sternum Tattoos Placement: The Complete Guide to Pain, Cost, and Aftercare
-2.092 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="550" cy="555" r="7"/><text class="lbl" x="550" y="577" text-anchor="middle">sternum</text></g>
+2.092 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="550" cy="571" r="7"/><text class="lbl" x="550" y="593" text-anchor="middle">sternum</text></g>
 <g class="node"><title>/blog/ribs-tattoo-placement
 Ribs Tattoo Placement Everything You Need to Know
-1.828 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="480" cy="545" r="7"/><text class="lbl" x="466" y="549" text-anchor="end">ribs</text></g>
+1.828 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="477" cy="561" r="7"/><text class="lbl" x="463" y="565" text-anchor="end">ribs</text></g>
 <g class="node"><title>/blog/back-tattoo-placement
 Back Tattoo Placement: A Complete Guide to Finding the Perfect Spot
-1.764 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="415" cy="515" r="7"/><text class="lbl" x="401" y="519" text-anchor="end">back</text></g>
+1.764 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="411" cy="530" r="7"/><text class="lbl" x="397" y="534" text-anchor="end">back</text></g>
 <g class="node"><title>/blog/neck-tattoo-placement
 A Comprehensive Guide to Neck Tattoo Placement: From Location and Pain to Design Ideas
-2.089 chữ · 3 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="361" cy="469" r="7"/><text class="lbl" x="347" y="473" text-anchor="end">neck</text></g>
+2.089 chữ · 3 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="355" cy="482" r="7"/><text class="lbl" x="341" y="486" text-anchor="end">neck</text></g>
 <g class="node"><title>/blog/behind-the-ear-tattoo-placement
 The Ultimate Guide to Behind the Ear Tattoo Placement
-1.760 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="323" cy="409" r="7"/><text class="lbl" x="309" y="413" text-anchor="end">behind-the-ear</text></g>
+1.760 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="315" cy="420" r="7"/><text class="lbl" x="301" y="424" text-anchor="end">behind-the-ear</text></g>
 <g class="node"><title>/blog/hip-tattoo-placement
 Hip Tattoo Placement Guide: Best Areas and Popular Designs
-1.909 chữ · 3 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="303" cy="341" r="7"/><text class="lbl" x="289" y="345" text-anchor="end">hip</text></g>
+1.909 chữ · 3 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="295" cy="350" r="7"/><text class="lbl" x="281" y="354" text-anchor="end">hip</text></g>
 <g class="node"><title>/blog/thigh-tattoo-placements
 Thigh Tattoo Placement: The Ultimate Guide to Designs, Pain &amp; Aftercare
-1.708 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="303" cy="269" r="7"/><text class="lbl" x="289" y="273" text-anchor="end">thigh</text></g>
+1.708 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="295" cy="276" r="7"/><text class="lbl" x="281" y="280" text-anchor="end">thigh</text></g>
 <g class="node"><title>/blog/leg-tattoo-placements
 Leg tattoo: Placement, Factor, Gender, Aftercare, Symbolism, ideas
-2.425 chữ · 5 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="323" cy="201" r="7"/><text class="lbl" x="309" y="205" text-anchor="end">leg</text></g>
+2.425 chữ · 5 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="315" cy="206" r="7"/><text class="lbl" x="301" y="210" text-anchor="end">leg</text></g>
 <g class="node"><title>/blog/ankle-tattoo-placement
 Ankle Tattoo Placement: 5 Key Areas for Your Perfect Design
-1.737 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="361" cy="141" r="7"/><text class="lbl" x="347" y="145" text-anchor="end">ankle</text></g>
+1.737 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="355" cy="144" r="7"/><text class="lbl" x="341" y="148" text-anchor="end">ankle</text></g>
 <g class="node"><title>/blog/foot-tattoo-placement
 Foot Tattoo: Placement, Pain, Cost, Age, Aftercare, Ideas
-2.020 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="415" cy="95" r="7"/><text class="lbl" x="401" y="99" text-anchor="end">foot</text></g>
+2.020 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="411" cy="96" r="7"/><text class="lbl" x="397" y="100" text-anchor="end">foot</text></g>
 <g class="node"><title>/blog/best-placement-for-fine-line-tattoo-style
 Where Is The Best Placement For A Fine Line Tattoo?
-1.900 chữ · 2 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="480" cy="65" r="7"/><text class="lbl" x="466" y="69" text-anchor="end">fine-line (placement)</text></g>
+1.900 chữ · 2 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="477" cy="65" r="7"/><text class="lbl" x="463" y="69" text-anchor="end">fine-line (placement)</text></g>
 <g class="node"><title>/blog/tattoo-placement
 Tattoo Placement Guide: Factors, Body Areas, Pain Levels, and How to Choose
-5.371 chữ · 26 trang link vào (ngữ cảnh)</title><rect class="pillar" x="455" y="283" width="191" height="44" rx="8"/><text class="pl-k" x="550" y="300" text-anchor="middle">TRỤ</text><text class="pl-t" x="550" y="317" text-anchor="middle">/blog/tattoo-placement</text></g>
+5.371 chữ · 26 trang link vào (ngữ cảnh)</title><rect class="pillar" x="455" y="291" width="191" height="44" rx="8"/><text class="pl-k" x="550" y="308" text-anchor="middle">TRỤ</text><text class="pl-t" x="550" y="325" text-anchor="middle">/blog/tattoo-placement</text></g>
 </svg></div>
   <ul class="notes"><li>Cụm blog mạnh nhất: 19/22 bài link hai chiều với <code>/blog/tattoo-placement</code>.</li><li><code>/blog/tattoo-pain-chart</code> đóng vai hub phụ (25 trang link vào).</li><li>Cụm gửi 14 link sang <code>/tattoo-aftercare</code> và 23 link về trang chủ, nhưng chỉ 1 link sang trang style (fine-line).</li></ul>
   <details><summary>Bảng URL của cụm</summary><table><thead><tr><th>URL</th><th>Vai trò</th><th>Số chữ</th><th>Liên kết với trụ</th><th>Link vào*</th><th>Link ra cụm khác</th></tr></thead><tbody><tr><td><a href="https://hyperinkers.com/blog/tattoo-placement" target="_blank" rel="noopener"><code>/blog/tattoo-placement</code></a></td><td>Trụ</td><td class="num">5.371</td><td>—</td><td class="num">26</td><td class="small">Giá, kích thước &amp; thời gian, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/blog/tattoo-pain-chart" target="_blank" rel="noopener"><code>/blog/tattoo-pain-chart</code></a></td><td>Hub phụ</td><td class="num">5.044</td><td>Hai chiều</td><td class="num">25</td><td class="small">Chuẩn bị &amp; quy trình xăm, Chăm sóc sau xăm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/blog/how-to-make-a-tattoo-not-hurt" target="_blank" rel="noopener"><code>/blog/how-to-make-a-tattoo-not-hurt</code></a></td><td>Con</td><td class="num">1.733</td><td>Không link</td><td class="num">3</td><td class="small">Chăm sóc sau xăm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/blog/where-is-the-best-spot-to-get-a-tattoo" target="_blank" rel="noopener"><code>/blog/where-is-the-best-spot-to-get-a-tattoo</code></a></td><td>Con</td><td class="num">1.690</td><td>Hai chiều</td><td class="num">1</td><td class="small">Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/blog/hidden-tattoo-placement" target="_blank" rel="noopener"><code>/blog/hidden-tattoo-placement</code></a></td><td>Con</td><td class="num">3.189</td><td>Hai chiều</td><td class="num">9</td><td class="small">Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/blog/arm-tattoo-placement" target="_blank" rel="noopener"><code>/blog/arm-tattoo-placement</code></a></td><td>Con</td><td class="num">3.037</td><td>Hai chiều</td><td class="num">6</td><td class="small">Chăm sóc sau xăm, Giá, kích thước &amp; thời gian, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/blog/sleeve-tattoo-placement" target="_blank" rel="noopener"><code>/blog/sleeve-tattoo-placement</code></a></td><td>Con</td><td class="num">2.265</td><td>Hai chiều</td><td class="num">3</td><td class="small">Chọn &amp; trao đổi với thợ, Giá, kích thước &amp; thời gian, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/blog/wrist-tattoo-placement" target="_blank" rel="noopener"><code>/blog/wrist-tattoo-placement</code></a></td><td>Con</td><td class="num">1.667</td><td>Hai chiều</td><td class="num">5</td><td class="small">Chăm sóc sau xăm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/blog/hand-tattoo-placement" target="_blank" rel="noopener"><code>/blog/hand-tattoo-placement</code></a></td><td>Con</td><td class="num">2.014</td><td>Hai chiều</td><td class="num">5</td><td class="small">Chăm sóc sau xăm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/blog/finger-tattoo-placement" target="_blank" rel="noopener"><code>/blog/finger-tattoo-placement</code></a></td><td>Con</td><td class="num">1.544</td><td>Hai chiều</td><td class="num">2</td><td class="small">Chăm sóc sau xăm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/blog/shoulder-tattoo-placement" target="_blank" rel="noopener"><code>/blog/shoulder-tattoo-placement</code></a></td><td>Con</td><td class="num">2.536</td><td>Hai chiều</td><td class="num">4</td><td class="small">Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/blog/chest-tattoo-placement" target="_blank" rel="noopener"><code>/blog/chest-tattoo-placement</code></a></td><td>Con</td><td class="num">1.956</td><td>Hai chiều</td><td class="num">4</td><td class="small">Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/blog/sternum-tattoo-placement" target="_blank" rel="noopener"><code>/blog/sternum-tattoo-placement</code></a></td><td>Con</td><td class="num">2.092</td><td>Hai chiều</td><td class="num">4</td><td class="small">Trang chủ &amp; thương hiệu, Ý tưởng, phong cách &amp; mẫu</td></tr><tr><td><a href="https://hyperinkers.com/blog/ribs-tattoo-placement" target="_blank" rel="noopener"><code>/blog/ribs-tattoo-placement</code></a></td><td>Con</td><td class="num">1.828</td><td>Hai chiều</td><td class="num">4</td><td class="small">Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/blog/back-tattoo-placement" target="_blank" rel="noopener"><code>/blog/back-tattoo-placement</code></a></td><td>Con</td><td class="num">1.764</td><td>Hai chiều</td><td class="num">4</td><td class="small">Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/blog/neck-tattoo-placement" target="_blank" rel="noopener"><code>/blog/neck-tattoo-placement</code></a></td><td>Con</td><td class="num">2.089</td><td>Hai chiều</td><td class="num">3</td><td class="small">Chăm sóc sau xăm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/blog/behind-the-ear-tattoo-placement" target="_blank" rel="noopener"><code>/blog/behind-the-ear-tattoo-placement</code></a></td><td>Con</td><td class="num">1.760</td><td>Hai chiều</td><td class="num">4</td><td class="small">Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/blog/hip-tattoo-placement" target="_blank" rel="noopener"><code>/blog/hip-tattoo-placement</code></a></td><td>Con</td><td class="num">1.909</td><td>Hai chiều</td><td class="num">3</td><td class="small">Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/blog/thigh-tattoo-placements" target="_blank" rel="noopener"><code>/blog/thigh-tattoo-placements</code></a></td><td>Con</td><td class="num">1.708</td><td>Chỉ trụ → con</td><td class="num">4</td><td class="small">Chăm sóc sau xăm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/blog/leg-tattoo-placements" target="_blank" rel="noopener"><code>/blog/leg-tattoo-placements</code></a></td><td>Con</td><td class="num">2.425</td><td>Hai chiều</td><td class="num">5</td><td class="small">Chăm sóc sau xăm, Giá, kích thước &amp; thời gian, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/blog/ankle-tattoo-placement" target="_blank" rel="noopener"><code>/blog/ankle-tattoo-placement</code></a></td><td>Con</td><td class="num">1.737</td><td>Hai chiều</td><td class="num">4</td><td class="small">Chăm sóc sau xăm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/blog/foot-tattoo-placement" target="_blank" rel="noopener"><code>/blog/foot-tattoo-placement</code></a></td><td>Con</td><td class="num">2.020</td><td>Hai chiều</td><td class="num">4</td><td class="small">Chăm sóc sau xăm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/blog/best-placement-for-fine-line-tattoo-style" target="_blank" rel="noopener"><code>/blog/best-placement-for-fine-line-tattoo-style</code></a></td><td>Con</td><td class="num">1.900</td><td>Chỉ con → trụ</td><td class="num">2</td><td class="small">Chăm sóc sau xăm, Dịch vụ xăm theo phong cách, Trang chủ &amp; thương hiệu, Ý tưởng, phong cách &amp; mẫu</td></tr></tbody></table></details>
@@ -652,53 +738,53 @@ How Much Does It Cost to Get a Tattoo in San Antonio?
   <h2 class="sec">Chuẩn bị &amp; quy trình xăm</h2>
   <p class="sec-sub">Intent: <b>first tattoo / process / consultation</b></p>
   <div class="meta-row"><span class="chip"><b>9</b> URL</span><span class="chip"><b>20.527</b> chữ</span><span class="chip"><b>1/8</b> con nối hai chiều với trụ</span></div>
-  <div class="diagram"><svg viewBox="0 0 1100 390" role="img" aria-label="Sơ đồ cụm Chuẩn bị &amp; quy trình xăm">
-<line class="e-peer" x1="550" y1="55" x2="451" y2="96"/>
-<line class="e-peer" x1="550" y1="55" x2="649" y2="96"/>
-<line class="e-peer" x1="550" y1="55" x2="649" y2="294"/>
-<line class="e-peer" x1="649" y1="96" x2="410" y2="195"/>
-<line class="e-peer" x1="649" y1="96" x2="690" y2="195"/>
-<line class="e-peer" x1="690" y1="195" x2="649" y2="96"/>
-<line class="e-peer" x1="649" y1="294" x2="649" y2="96"/>
-<line class="e-peer" x1="550" y1="335" x2="451" y2="294"/>
-<line class="e-peer" x1="451" y1="294" x2="550" y2="335"/>
-<line class="e-peer" x1="410" y1="195" x2="649" y2="96"/>
-<line class="e-peer" x1="451" y1="96" x2="550" y2="55"/>
-<line class="e-up" x1="550" y1="195" x2="550" y2="55"/>
-<line class="e-none" x1="550" y1="195" x2="649" y2="96"/>
-<line class="e-none" x1="550" y1="195" x2="690" y2="195"/>
-<line class="e-none" x1="550" y1="195" x2="649" y2="294"/>
-<line class="e-up" x1="550" y1="195" x2="550" y2="335"/>
-<line class="e-both" x1="550" y1="195" x2="451" y2="294"/>
-<line class="e-none" x1="550" y1="195" x2="410" y2="195"/>
-<line class="e-none" x1="550" y1="195" x2="451" y2="96"/>
+  <div class="diagram"><svg viewBox="0 0 1100 374" role="img" aria-label="Sơ đồ cụm Chuẩn bị &amp; quy trình xăm">
+<line class="e-peer" x1="550" y1="55" x2="643" y2="280"/>
+<line class="e-peer" x1="550" y1="55" x2="643" y2="94"/>
+<line class="e-peer" x1="550" y1="55" x2="457" y2="94"/>
+<line class="e-peer" x1="643" y1="94" x2="682" y2="187"/>
+<line class="e-peer" x1="643" y1="94" x2="418" y2="187"/>
+<line class="e-peer" x1="682" y1="187" x2="643" y2="94"/>
+<line class="e-peer" x1="643" y1="280" x2="643" y2="94"/>
+<line class="e-peer" x1="550" y1="319" x2="457" y2="280"/>
+<line class="e-peer" x1="457" y1="280" x2="550" y2="319"/>
+<line class="e-peer" x1="418" y1="187" x2="643" y2="94"/>
+<line class="e-peer" x1="457" y1="94" x2="550" y2="55"/>
+<line class="e-up" x1="550" y1="187" x2="550" y2="55"/>
+<line class="e-none" x1="550" y1="187" x2="643" y2="94"/>
+<line class="e-none" x1="550" y1="187" x2="682" y2="187"/>
+<line class="e-none" x1="550" y1="187" x2="643" y2="280"/>
+<line class="e-up" x1="550" y1="187" x2="550" y2="319"/>
+<line class="e-both" x1="550" y1="187" x2="457" y2="280"/>
+<line class="e-none" x1="550" y1="187" x2="418" y2="187"/>
+<line class="e-none" x1="550" y1="187" x2="457" y2="94"/>
 <g class="node"><title>/blog/what-is-a-tattoo
 What Is a Tattoo? Everything You Need to Know Before You Get Inked
 2.144 chữ · 2 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="550" cy="55" r="7"/><text class="lbl" x="550" y="41" text-anchor="middle">what-is-a-tattoo</text></g>
 <g class="node"><title>/blog/process-of-getting-a-tattoo
 What is the Process of Getting A Tattoo? Step by Step Guide
-1.502 chữ · 8 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="649" cy="96" r="7"/><text class="lbl" x="663" y="100" text-anchor="start">process-of-getting-a-tattoo</text></g>
+1.502 chữ · 8 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="643" cy="94" r="7"/><text class="lbl" x="657" y="98" text-anchor="start">process-of-getting-a-tattoo</text></g>
 <g class="node"><title>/blog/what-is-a-tattoo-consultation
 What is a tattoo consultation? 7 Steps to Prepare for the Perfect Tattoo
-2.147 chữ · 8 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="690" cy="195" r="7"/><text class="lbl" x="704" y="199" text-anchor="start">what-is-a-tattoo-consultation</text></g>
+2.147 chữ · 8 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="682" cy="187" r="7"/><text class="lbl" x="696" y="191" text-anchor="start">what-is-a-tattoo-consultation</text></g>
 <g class="node"><title>/blog/what-is-a-walk-in-tattoo
 What is a Walk-In Tattoo? Everything You Need to Know
-2.124 chữ · 2 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="649" cy="294" r="7"/><text class="lbl" x="663" y="298" text-anchor="start">what-is-a-walk-in-tattoo</text></g>
+2.124 chữ · 2 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="643" cy="280" r="7"/><text class="lbl" x="657" y="284" text-anchor="start">what-is-a-walk-in-tattoo</text></g>
 <g class="node"><title>/blog/what-not-to-do-before-a-tattoo
 What Not To Do Before Getting A Tattoo? Things You Should To Know
-1.556 chữ · 2 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="550" cy="335" r="7"/><text class="lbl" x="550" y="357" text-anchor="middle">what-not-to-do-before-a-tattoo</text></g>
+1.556 chữ · 2 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="550" cy="319" r="7"/><text class="lbl" x="550" y="341" text-anchor="middle">what-not-to-do-before-a-tattoo</text></g>
 <g class="node"><title>/blog/what-to-eat-before-your-first-tattoo
 What to Eat before Getting a Tattoo: A Guide to Preparing your Skin
-3.120 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="451" cy="294" r="7"/><text class="lbl" x="437" y="298" text-anchor="end">what-to-eat-before-your-first-tattoo</text></g>
+3.120 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="457" cy="280" r="7"/><text class="lbl" x="443" y="284" text-anchor="end">what-to-eat-before-your-first-tattoo</text></g>
 <g class="node"><title>/blog/why-do-tattoo-artist-shave-before-tattoo
 Why Do Tattoo Artists Shave Before Tattooing? (It’s More Important Than You Think)
-1.205 chữ · 1 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="410" cy="195" r="7"/><text class="lbl" x="396" y="199" text-anchor="end">why-do-tattoo-artist-shave-before-ta…</text></g>
+1.205 chữ · 1 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="418" cy="187" r="7"/><text class="lbl" x="404" y="191" text-anchor="end">why-do-tattoo-artist-shave-before-ta…</text></g>
 <g class="node"><title>/blog/what-is-tattoo-ink-made-of
 What Is Tattoo Ink Made Of? Ingredients, Production, and Safety
-2.969 chữ · 2 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="451" cy="96" r="7"/><text class="lbl" x="437" y="100" text-anchor="end">what-is-tattoo-ink-made-of</text></g>
+2.969 chữ · 2 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="457" cy="94" r="7"/><text class="lbl" x="443" y="98" text-anchor="end">what-is-tattoo-ink-made-of</text></g>
 <g class="node"><title>/blog/things-to-know-before-your-first-tattoo
 What to Know Before Your First Tattoo? A First-Timer’s Guide
-3.760 chữ · 11 trang link vào (ngữ cảnh)</title><rect class="pillar" x="370" y="173" width="361" height="44" rx="8"/><text class="pl-k" x="550" y="190" text-anchor="middle">TRỤ</text><text class="pl-t" x="550" y="207" text-anchor="middle">/blog/things-to-know-before-your-first-tattoo</text></g>
+3.760 chữ · 11 trang link vào (ngữ cảnh)</title><rect class="pillar" x="370" y="165" width="361" height="44" rx="8"/><text class="pl-k" x="550" y="182" text-anchor="middle">TRỤ</text><text class="pl-t" x="550" y="199" text-anchor="middle">/blog/things-to-know-before-your-first-tattoo</text></g>
 </svg></div>
   <ul class="notes"><li>Cụm lỏng: 5/8 bài không link qua lại với trụ.</li><li>Trụ <code>things-to-know-before-your-first-tattoo</code> lại được nhiều trang “tiền” link tới (trang chủ, /tattoo, /faq, /tattoo-aftercare).</li><li>4 bài link tới <code>/blog/what-to-do-before-your-first-tattoo</code>, URL này 301 về trụ. Nên sửa thành link thẳng.</li></ul>
   <details><summary>Bảng URL của cụm</summary><table><thead><tr><th>URL</th><th>Vai trò</th><th>Số chữ</th><th>Liên kết với trụ</th><th>Link vào*</th><th>Link ra cụm khác</th></tr></thead><tbody><tr><td><a href="https://hyperinkers.com/blog/things-to-know-before-your-first-tattoo" target="_blank" rel="noopener"><code>/blog/things-to-know-before-your-first-tattoo</code></a></td><td>Trụ</td><td class="num">3.760</td><td>—</td><td class="num">11</td><td class="small">Chăm sóc sau xăm, Chọn &amp; trao đổi với thợ, Giá, kích thước &amp; thời gian, Trang chủ &amp; thương hiệu, Vị trí xăm &amp; mức đau, Ý tưởng, phong cách &amp; mẫu</td></tr><tr><td><a href="https://hyperinkers.com/blog/what-is-a-tattoo" target="_blank" rel="noopener"><code>/blog/what-is-a-tattoo</code></a></td><td>Con</td><td class="num">2.144</td><td>Chỉ con → trụ</td><td class="num">2</td><td class="small">Trang chủ &amp; thương hiệu, Ý tưởng, phong cách &amp; mẫu</td></tr><tr><td><a href="https://hyperinkers.com/blog/process-of-getting-a-tattoo" target="_blank" rel="noopener"><code>/blog/process-of-getting-a-tattoo</code></a></td><td>Con</td><td class="num">1.502</td><td>Không link</td><td class="num">8</td><td class="small">Chăm sóc sau xăm, Chọn &amp; trao đổi với thợ, Giá, kích thước &amp; thời gian, Trang chủ &amp; thương hiệu, Vị trí xăm &amp; mức đau</td></tr><tr><td><a href="https://hyperinkers.com/blog/what-is-a-tattoo-consultation" target="_blank" rel="noopener"><code>/blog/what-is-a-tattoo-consultation</code></a></td><td>Con</td><td class="num">2.147</td><td>Không link</td><td class="num">8</td><td class="small">Chọn &amp; trao đổi với thợ, Giá, kích thước &amp; thời gian, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/blog/what-is-a-walk-in-tattoo" target="_blank" rel="noopener"><code>/blog/what-is-a-walk-in-tattoo</code></a></td><td>Con</td><td class="num">2.124</td><td>Không link</td><td class="num">2</td><td class="small">Giá, kích thước &amp; thời gian, Trang chủ &amp; thương hiệu, Ý tưởng, phong cách &amp; mẫu</td></tr><tr><td><a href="https://hyperinkers.com/blog/what-not-to-do-before-a-tattoo" target="_blank" rel="noopener"><code>/blog/what-not-to-do-before-a-tattoo</code></a></td><td>Con</td><td class="num">1.556</td><td>Chỉ con → trụ</td><td class="num">2</td><td class="small">Chăm sóc sau xăm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/blog/what-to-eat-before-your-first-tattoo" target="_blank" rel="noopener"><code>/blog/what-to-eat-before-your-first-tattoo</code></a></td><td>Con</td><td class="num">3.120</td><td>Hai chiều</td><td class="num">4</td><td class="small">Chăm sóc sau xăm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/blog/why-do-tattoo-artist-shave-before-tattoo" target="_blank" rel="noopener"><code>/blog/why-do-tattoo-artist-shave-before-tattoo</code></a></td><td>Con</td><td class="num">1.205</td><td>Không link</td><td class="num">1</td><td class="small">Chăm sóc sau xăm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/blog/what-is-tattoo-ink-made-of" target="_blank" rel="noopener"><code>/blog/what-is-tattoo-ink-made-of</code></a></td><td>Con</td><td class="num">2.969</td><td>Không link</td><td class="num">2</td><td class="small">Chăm sóc sau xăm, Trang chủ &amp; thương hiệu</td></tr></tbody></table></details>
@@ -709,8 +795,8 @@ What to Know Before Your First Tattoo? A First-Timer’s Guide
   <p class="sec-sub">Intent: <b>how to choose / message / ask a tattoo artist</b></p>
   <div class="meta-row"><span class="chip"><b>6</b> URL</span><span class="chip"><b>11.788</b> chữ</span><span class="chip"><b>1/5</b> con nối hai chiều với trụ</span></div>
   <div class="diagram"><svg viewBox="0 0 1100 370" role="img" aria-label="Sơ đồ cụm Chọn &amp; trao đổi với thợ">
-<line class="e-peer" x1="550" y1="55" x2="674" y2="145"/>
 <line class="e-peer" x1="550" y1="55" x2="474" y2="290"/>
+<line class="e-peer" x1="550" y1="55" x2="674" y2="145"/>
 <line class="e-peer" x1="626" y1="290" x2="550" y2="55"/>
 <line class="e-peer" x1="626" y1="290" x2="674" y2="145"/>
 <line class="e-peer" x1="474" y1="290" x2="550" y2="55"/>
@@ -745,65 +831,111 @@ How to Choose the Perfect Tattoo Artist: 6 Expert Steps for Beginners
   <p class="sec-tag">CỤM 10 · BLOG</p>
   <h2 class="sec">Ý tưởng, phong cách &amp; mẫu</h2>
   <p class="sec-sub">Intent: <b>tattoo styles / choose design / flash</b></p>
-  <div class="meta-row"><span class="chip"><b>4</b> URL</span><span class="chip"><b>11.316</b> chữ</span><span class="chip"><b>2/3</b> con nối hai chiều với trụ</span></div>
-  <div class="diagram"><svg viewBox="0 0 1100 370" role="img" aria-label="Sơ đồ cụm Ý tưởng, phong cách &amp; mẫu">
-<line class="e-peer" x1="550" y1="55" x2="663" y2="250"/>
-<line class="e-peer" x1="663" y1="250" x2="550" y2="55"/>
-<line class="e-both" x1="550" y1="185" x2="550" y2="55"/>
-<line class="e-both" x1="550" y1="185" x2="663" y2="250"/>
-<line class="e-up" x1="550" y1="185" x2="437" y2="250"/>
+  <div class="meta-row"><span class="chip"><b>4</b> URL</span><span class="chip"><b>11.316</b> chữ</span><span class="chip"><b>2/3</b> con nối hai chiều với trụ</span><span class="chip chip-plan"><b>+15</b> bài dự kiến (chưa viết)</span></div>
+  <div class="diagram"><svg viewBox="0 0 1100 554" role="img" aria-label="Sơ đồ cụm Ý tưởng, phong cách &amp; mẫu">
+<line class="e-plan" x1="550" y1="277" x2="742" y2="166"/>
+<line class="e-plan" x1="550" y1="277" x2="769" y2="238"/>
+<line class="e-plan" x1="550" y1="277" x2="769" y2="316"/>
+<line class="e-plan" x1="550" y1="277" x2="742" y2="388"/>
+<line class="e-plan" x1="550" y1="277" x2="693" y2="447"/>
+<line class="e-plan" x1="550" y1="277" x2="626" y2="486"/>
+<line class="e-plan" x1="550" y1="277" x2="550" y2="499"/>
+<line class="e-plan" x1="550" y1="277" x2="474" y2="486"/>
+<line class="e-plan" x1="550" y1="277" x2="407" y2="447"/>
+<line class="e-plan" x1="550" y1="277" x2="358" y2="388"/>
+<line class="e-plan" x1="550" y1="277" x2="331" y2="316"/>
+<line class="e-plan" x1="550" y1="277" x2="331" y2="238"/>
+<line class="e-plan" x1="550" y1="277" x2="358" y2="166"/>
+<line class="e-plan" x1="550" y1="277" x2="407" y2="107"/>
+<line class="e-plan" x1="550" y1="277" x2="474" y2="68"/>
+<line class="e-peer" x1="550" y1="55" x2="626" y2="68"/>
+<line class="e-peer" x1="626" y1="68" x2="550" y2="55"/>
+<line class="e-both" x1="550" y1="277" x2="550" y2="55"/>
+<line class="e-both" x1="550" y1="277" x2="626" y2="68"/>
+<line class="e-up" x1="550" y1="277" x2="693" y2="107"/>
 <g class="node"><title>/blog/how-to-choose-a-tattoo-design
 How to Choose a Tattoo Design That You’ll Never Regret
 1.770 chữ · 6 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="550" cy="55" r="7"/><text class="lbl" x="550" y="41" text-anchor="middle">how-to-choose-a-tattoo-design</text></g>
 <g class="node"><title>/blog/tattoos-that-age-well
 Tattoos That Age Well: Your Guide To Designs, Placements, And Care
-2.343 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="663" cy="250" r="7"/><text class="lbl" x="677" y="254" text-anchor="start">tattoos-that-age-well</text></g>
+2.343 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="626" cy="68" r="7"/><text class="lbl" x="640" y="72" text-anchor="start">tattoos-that-age-well</text></g>
 <g class="node"><title>/blog/what-is-a-flash-tattoo
 What Is a Flash Tattoo? Quick Explanation
-2.273 chữ · 2 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="437" cy="250" r="7"/><text class="lbl" x="423" y="254" text-anchor="end">what-is-a-flash-tattoo</text></g>
+2.273 chữ · 2 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="693" cy="107" r="7"/><text class="lbl" x="707" y="111" text-anchor="start">what-is-a-flash-tattoo</text></g>
+<g class="node"><title>CHƯA VIẾT · what is american traditional tattoo</title><circle class="n-plan" cx="742" cy="166" r="7"/><text class="lbl lbl-plan" x="756" y="170" text-anchor="start">what is american traditional tattoo</text></g>
+<g class="node"><title>CHƯA VIẾT · what is a fine line tattoo</title><circle class="n-plan" cx="769" cy="238" r="7"/><text class="lbl lbl-plan" x="783" y="242" text-anchor="start">what is a fine line tattoo</text></g>
+<g class="node"><title>CHƯA VIẾT · what is a sleeve tattoo</title><circle class="n-plan" cx="769" cy="316" r="7"/><text class="lbl lbl-plan" x="783" y="320" text-anchor="start">what is a sleeve tattoo</text></g>
+<g class="node"><title>CHƯA VIẾT · anime tattoo</title><circle class="n-plan" cx="742" cy="388" r="7"/><text class="lbl lbl-plan" x="756" y="392" text-anchor="start">anime tattoo</text></g>
+<g class="node"><title>CHƯA VIẾT · neo traditional tattoo</title><circle class="n-plan" cx="693" cy="447" r="7"/><text class="lbl lbl-plan" x="707" y="451" text-anchor="start">neo traditional tattoo</text></g>
+<g class="node"><title>CHƯA VIẾT · japanese tattoos</title><circle class="n-plan" cx="626" cy="486" r="7"/><text class="lbl lbl-plan" x="640" y="490" text-anchor="start">japanese tattoos</text></g>
+<g class="node"><title>CHƯA VIẾT · what is a watercolor tattoo</title><circle class="n-plan" cx="550" cy="499" r="7"/><text class="lbl lbl-plan" x="550" y="521" text-anchor="middle">what is a watercolor tattoo</text></g>
+<g class="node"><title>CHƯA VIẾT · what is a geometric tattoo</title><circle class="n-plan" cx="474" cy="486" r="7"/><text class="lbl lbl-plan" x="460" y="490" text-anchor="end">what is a geometric tattoo</text></g>
+<g class="node"><title>CHƯA VIẾT · what is a script tattoo</title><circle class="n-plan" cx="407" cy="447" r="7"/><text class="lbl lbl-plan" x="393" y="451" text-anchor="end">what is a script tattoo</text></g>
+<g class="node"><title>CHƯA VIẾT · what is a portrait tattoo</title><circle class="n-plan" cx="358" cy="388" r="7"/><text class="lbl lbl-plan" x="344" y="392" text-anchor="end">what is a portrait tattoo</text></g>
+<g class="node"><title>CHƯA VIẾT · black and grey tattoo</title><circle class="n-plan" cx="331" cy="316" r="7"/><text class="lbl lbl-plan" x="317" y="320" text-anchor="end">black and grey tattoo</text></g>
+<g class="node"><title>CHƯA VIẾT · realism tattoo</title><circle class="n-plan" cx="331" cy="238" r="7"/><text class="lbl lbl-plan" x="317" y="242" text-anchor="end">realism tattoo</text></g>
+<g class="node"><title>CHƯA VIẾT · angel tattoo meaning</title><circle class="n-plan" cx="358" cy="166" r="7"/><text class="lbl lbl-plan" x="344" y="170" text-anchor="end">angel tattoo meaning</text></g>
+<g class="node"><title>CHƯA VIẾT · san antonio tattoo ideas</title><circle class="n-plan" cx="407" cy="107" r="7"/><text class="lbl lbl-plan" x="393" y="111" text-anchor="end">san antonio tattoo ideas</text></g>
+<g class="node"><title>CHƯA VIẾT · san antonio spurs tattoo</title><circle class="n-plan" cx="474" cy="68" r="7"/><text class="lbl lbl-plan" x="460" y="72" text-anchor="end">san antonio spurs tattoo</text></g>
 <g class="node"><title>/blog/tattoo-styles-guide
 Tattoo Styles: Names, Visual Traits, and How to Choose Yours
-4.930 chữ · 10 trang link vào (ngữ cảnh)</title><rect class="pillar" x="444" y="163" width="213" height="44" rx="8"/><text class="pl-k" x="550" y="180" text-anchor="middle">TRỤ</text><text class="pl-t" x="550" y="197" text-anchor="middle">/blog/tattoo-styles-guide</text></g>
+4.930 chữ · 10 trang link vào (ngữ cảnh)</title><rect class="pillar" x="444" y="255" width="213" height="44" rx="8"/><text class="pl-k" x="550" y="272" text-anchor="middle">TRỤ</text><text class="pl-t" x="550" y="289" text-anchor="middle">/blog/tattoo-styles-guide</text></g>
 </svg></div>
-  <ul class="notes"><li><code>tattoo-styles-guide</code> (4.930 chữ) là cầu nối tự nhiên nhất từ blog sang 14 trang style. Hiện bài này <b>không có link nào</b> sang trang style.</li></ul>
-  <details><summary>Bảng URL của cụm</summary><table><thead><tr><th>URL</th><th>Vai trò</th><th>Số chữ</th><th>Liên kết với trụ</th><th>Link vào*</th><th>Link ra cụm khác</th></tr></thead><tbody><tr><td><a href="https://hyperinkers.com/blog/tattoo-styles-guide" target="_blank" rel="noopener"><code>/blog/tattoo-styles-guide</code></a></td><td>Trụ</td><td class="num">4.930</td><td>—</td><td class="num">10</td><td class="small">Chuẩn bị &amp; quy trình xăm, Chọn &amp; trao đổi với thợ, Trang chủ &amp; thương hiệu, Vị trí xăm &amp; mức đau</td></tr><tr><td><a href="https://hyperinkers.com/blog/how-to-choose-a-tattoo-design" target="_blank" rel="noopener"><code>/blog/how-to-choose-a-tattoo-design</code></a></td><td>Con</td><td class="num">1.770</td><td>Hai chiều</td><td class="num">6</td><td class="small">Chọn &amp; trao đổi với thợ, Giá, kích thước &amp; thời gian, Trang chủ &amp; thương hiệu, Vị trí xăm &amp; mức đau</td></tr><tr><td><a href="https://hyperinkers.com/blog/tattoos-that-age-well" target="_blank" rel="noopener"><code>/blog/tattoos-that-age-well</code></a></td><td>Con</td><td class="num">2.343</td><td>Hai chiều</td><td class="num">4</td><td class="small">Chăm sóc sau xăm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/blog/what-is-a-flash-tattoo" target="_blank" rel="noopener"><code>/blog/what-is-a-flash-tattoo</code></a></td><td>Con</td><td class="num">2.273</td><td>Chỉ con → trụ</td><td class="num">2</td><td class="small">Chuẩn bị &amp; quy trình xăm, Trang chủ &amp; thương hiệu</td></tr></tbody></table></details>
+  <ul class="notes"><li><code>tattoo-styles-guide</code> (4.930 chữ) là cầu nối tự nhiên nhất từ blog sang 14 trang style. Hiện bài này <b>không có link nào</b> sang trang style.</li><li><b>15 bài dự kiến</b> sẽ biến cụm này thành cầu nối chính từ blog sang cụm Phong cách. 12/15 bài có trang style tương ứng (anime, japanese, realism, portrait, fine line…), nên mỗi bài cần link sang đúng trang <code>/tattoo/…-san-antonio</code> đó. Riêng watercolor chưa có trang style.</li><li>Các key ngắn <i>anime tattoo, japanese tattoos, black and grey tattoo, realism tattoo, neo traditional tattoo</i> rất gần key của trang style. Cần chốt bài blog nhắm ý định “ý tưởng / ý nghĩa”, để trang style giữ key có “san antonio”.</li><li><i>san antonio tattoo ideas</i> và <i>san antonio spurs tattoo</i> là 2 bài ý tưởng gắn với địa phương, có thể link về trang chủ.</li></ul>
+  <details><summary>Bảng URL của cụm</summary><table><thead><tr><th>URL</th><th>Vai trò</th><th>Số chữ</th><th>Liên kết với trụ</th><th>Link vào*</th><th>Link ra cụm khác</th></tr></thead><tbody><tr><td><a href="https://hyperinkers.com/blog/tattoo-styles-guide" target="_blank" rel="noopener"><code>/blog/tattoo-styles-guide</code></a></td><td>Trụ</td><td class="num">4.930</td><td>—</td><td class="num">10</td><td class="small">Chuẩn bị &amp; quy trình xăm, Chọn &amp; trao đổi với thợ, Trang chủ &amp; thương hiệu, Vị trí xăm &amp; mức đau</td></tr><tr><td><a href="https://hyperinkers.com/blog/how-to-choose-a-tattoo-design" target="_blank" rel="noopener"><code>/blog/how-to-choose-a-tattoo-design</code></a></td><td>Con</td><td class="num">1.770</td><td>Hai chiều</td><td class="num">6</td><td class="small">Chọn &amp; trao đổi với thợ, Giá, kích thước &amp; thời gian, Trang chủ &amp; thương hiệu, Vị trí xăm &amp; mức đau</td></tr><tr><td><a href="https://hyperinkers.com/blog/tattoos-that-age-well" target="_blank" rel="noopener"><code>/blog/tattoos-that-age-well</code></a></td><td>Con</td><td class="num">2.343</td><td>Hai chiều</td><td class="num">4</td><td class="small">Chăm sóc sau xăm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/blog/what-is-a-flash-tattoo" target="_blank" rel="noopener"><code>/blog/what-is-a-flash-tattoo</code></a></td><td>Con</td><td class="num">2.273</td><td>Chỉ con → trụ</td><td class="num">2</td><td class="small">Chuẩn bị &amp; quy trình xăm, Trang chủ &amp; thương hiệu</td></tr><tr class="row-plan"><td>what is american traditional tattoo</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small"></td></tr><tr class="row-plan"><td>what is a fine line tattoo</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small"></td></tr><tr class="row-plan"><td>what is a sleeve tattoo</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small"></td></tr><tr class="row-plan"><td>anime tattoo</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small"></td></tr><tr class="row-plan"><td>neo traditional tattoo</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small"></td></tr><tr class="row-plan"><td>japanese tattoos</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small"></td></tr><tr class="row-plan"><td>what is a watercolor tattoo</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small"></td></tr><tr class="row-plan"><td>what is a geometric tattoo</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small"></td></tr><tr class="row-plan"><td>what is a script tattoo</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small"></td></tr><tr class="row-plan"><td>what is a portrait tattoo</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small"></td></tr><tr class="row-plan"><td>black and grey tattoo</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small"></td></tr><tr class="row-plan"><td>realism tattoo</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small"></td></tr><tr class="row-plan"><td>angel tattoo meaning</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small"></td></tr><tr class="row-plan"><td>san antonio tattoo ideas</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small"></td></tr><tr class="row-plan"><td>san antonio spurs tattoo</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small"></td></tr></tbody></table></details>
 </div></section>
 <section id="c-care"><div class="wrap">
   <p class="sec-tag">CỤM 11 · BLOG</p>
   <h2 class="sec">Chăm sóc sau xăm</h2>
   <p class="sec-sub">Intent: <b>tattoo aftercare / healing stages</b></p>
-  <div class="meta-row"><span class="chip"><b>5</b> URL</span><span class="chip"><b>9.885</b> chữ</span><span class="chip"><b>0/4</b> con nối hai chiều với trụ</span></div>
-  <div class="diagram"><svg viewBox="0 0 1100 370" role="img" aria-label="Sơ đồ cụm Chăm sóc sau xăm">
-<line class="e-peer" x1="550" y1="55" x2="550" y2="315"/>
-<line class="e-peer" x1="550" y1="55" x2="420" y2="185"/>
-<line class="e-peer" x1="550" y1="55" x2="680" y2="185"/>
-<line class="e-peer" x1="680" y1="185" x2="550" y2="315"/>
-<line class="e-peer" x1="680" y1="185" x2="420" y2="185"/>
-<line class="e-peer" x1="680" y1="185" x2="550" y2="55"/>
-<line class="e-peer" x1="550" y1="315" x2="680" y2="185"/>
-<line class="e-peer" x1="420" y1="185" x2="680" y2="185"/>
-<line class="e-up" x1="550" y1="185" x2="550" y2="55"/>
-<line class="e-up" x1="550" y1="185" x2="680" y2="185"/>
-<line class="e-up" x1="550" y1="185" x2="550" y2="315"/>
-<line class="e-up" x1="550" y1="185" x2="420" y2="185"/>
+  <div class="meta-row"><span class="chip"><b>5</b> URL</span><span class="chip"><b>9.885</b> chữ</span><span class="chip"><b>0/4</b> con nối hai chiều với trụ</span><span class="chip chip-plan"><b>+8</b> bài dự kiến (chưa viết)</span></div>
+  <div class="diagram"><svg viewBox="0 0 1100 446" role="img" aria-label="Sơ đồ cụm Chăm sóc sau xăm">
+<line class="e-plan" x1="550" y1="223" x2="695" y2="307"/>
+<line class="e-plan" x1="550" y1="223" x2="634" y2="368"/>
+<line class="e-plan" x1="550" y1="223" x2="550" y2="391"/>
+<line class="e-plan" x1="550" y1="223" x2="466" y2="368"/>
+<line class="e-plan" x1="550" y1="223" x2="405" y2="307"/>
+<line class="e-plan" x1="550" y1="223" x2="382" y2="223"/>
+<line class="e-plan" x1="550" y1="223" x2="405" y2="139"/>
+<line class="e-plan" x1="550" y1="223" x2="466" y2="78"/>
+<line class="e-peer" x1="550" y1="55" x2="695" y2="139"/>
+<line class="e-peer" x1="550" y1="55" x2="634" y2="78"/>
+<line class="e-peer" x1="550" y1="55" x2="718" y2="223"/>
+<line class="e-peer" x1="634" y1="78" x2="695" y2="139"/>
+<line class="e-peer" x1="634" y1="78" x2="550" y2="55"/>
+<line class="e-peer" x1="634" y1="78" x2="718" y2="223"/>
+<line class="e-peer" x1="695" y1="139" x2="634" y2="78"/>
+<line class="e-peer" x1="718" y1="223" x2="634" y2="78"/>
+<line class="e-up" x1="550" y1="223" x2="550" y2="55"/>
+<line class="e-up" x1="550" y1="223" x2="634" y2="78"/>
+<line class="e-up" x1="550" y1="223" x2="695" y2="139"/>
+<line class="e-up" x1="550" y1="223" x2="718" y2="223"/>
 <g class="node"><title>/blog/tattoo-healing-stages
 Tattoo Healing Stages Day by Day, From Day 1 to Month 6
 3.408 chữ · 3 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="550" cy="55" r="7"/><text class="lbl" x="550" y="41" text-anchor="middle">tattoo-healing-stages</text></g>
 <g class="node"><title>/blog/what-to-avoid-after-getting-a-tattoo
 What to Avoid After Getting a Tattoo? 11 important things you should know
-2.087 chữ · 6 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="680" cy="185" r="7"/><text class="lbl" x="694" y="189" text-anchor="start">what-to-avoid-after-getting-a-tattoo</text></g>
+2.087 chữ · 6 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="634" cy="78" r="7"/><text class="lbl" x="648" y="82" text-anchor="start">what-to-avoid-after-getting-a-tattoo</text></g>
 <g class="node"><title>/blog/drinking-after-getting-a-tattoo
 Drinking After Getting a Tattoo? Everything You Need To Know
-1.501 chữ · 3 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="550" cy="315" r="7"/><text class="lbl" x="550" y="337" text-anchor="middle">drinking-after-getting-a-tattoo</text></g>
+1.501 chữ · 3 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="695" cy="139" r="7"/><text class="lbl" x="709" y="143" text-anchor="start">drinking-after-getting-a-tattoo</text></g>
 <g class="node"><title>/blog/can-you-ice-a-new-tattoo
 Can You Ice a New Tattoo? An Expert Guide to Safe and Effective Aftercare
-1.443 chữ · 2 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="420" cy="185" r="7"/><text class="lbl" x="406" y="189" text-anchor="end">can-you-ice-a-new-tattoo</text></g>
+1.443 chữ · 2 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="718" cy="223" r="7"/><text class="lbl" x="732" y="227" text-anchor="start">can-you-ice-a-new-tattoo</text></g>
+<g class="node"><title>CHƯA VIẾT · infected tattoo</title><circle class="n-plan" cx="695" cy="307" r="7"/><text class="lbl lbl-plan" x="709" y="311" text-anchor="start">infected tattoo</text></g>
+<g class="node"><title>CHƯA VIẾT · tattoo blowout</title><circle class="n-plan" cx="634" cy="368" r="7"/><text class="lbl lbl-plan" x="648" y="372" text-anchor="start">tattoo blowout</text></g>
+<g class="node"><title>CHƯA VIẾT · tattoo peeling</title><circle class="n-plan" cx="550" cy="391" r="7"/><text class="lbl lbl-plan" x="550" y="413" text-anchor="middle">tattoo peeling</text></g>
+<g class="node"><title>CHƯA VIẾT · why is my tattoo raised</title><circle class="n-plan" cx="466" cy="368" r="7"/><text class="lbl lbl-plan" x="452" y="372" text-anchor="end">why is my tattoo raised</text></g>
+<g class="node"><title>CHƯA VIẾT · how long after a tattoo can you swim</title><circle class="n-plan" cx="405" cy="307" r="7"/><text class="lbl lbl-plan" x="391" y="311" text-anchor="end">how long after a tattoo can you swim</text></g>
+<g class="node"><title>CHƯA VIẾT · can you workout after getting a tattoo</title><circle class="n-plan" cx="382" cy="223" r="7"/><text class="lbl lbl-plan" x="368" y="227" text-anchor="end">can you workout after getting a tattoo</text></g>
+<g class="node"><title>CHƯA VIẾT · how often to wash new tattoo</title><circle class="n-plan" cx="405" cy="139" r="7"/><text class="lbl lbl-plan" x="391" y="143" text-anchor="end">how often to wash new tattoo</text></g>
+<g class="node"><title>CHƯA VIẾT · can you put sunscreen on a new tattoo</title><circle class="n-plan" cx="466" cy="78" r="7"/><text class="lbl lbl-plan" x="452" y="82" text-anchor="end">can you put sunscreen on a new tattoo</text></g>
 <g class="node"><title>/tattoo-aftercare
 Tattoo Aftercare: Tips and Instructions
-1.446 chữ · 26 trang link vào (ngữ cảnh)</title><rect class="pillar" x="473" y="163" width="154" height="44" rx="8"/><text class="pl-k" x="550" y="180" text-anchor="middle">TRỤ</text><text class="pl-t" x="550" y="197" text-anchor="middle">/tattoo-aftercare</text></g>
+1.446 chữ · 26 trang link vào (ngữ cảnh)</title><rect class="pillar" x="473" y="201" width="154" height="44" rx="8"/><text class="pl-k" x="550" y="218" text-anchor="middle">TRỤ</text><text class="pl-t" x="550" y="235" text-anchor="middle">/tattoo-aftercare</text></g>
 </svg></div>
-  <ul class="notes"><li>Trụ là page <code>/tattoo-aftercare</code> (1.446 chữ). Cả 4 bài con đều link lên trụ, nhưng trụ không link xuống bài nào.</li><li>Bài con <code>tattoo-healing-stages</code> (3.408 chữ) dài hơn chính trang trụ.</li></ul>
-  <details><summary>Bảng URL của cụm</summary><table><thead><tr><th>URL</th><th>Vai trò</th><th>Số chữ</th><th>Liên kết với trụ</th><th>Link vào*</th><th>Link ra cụm khác</th></tr></thead><tbody><tr><td><a href="https://hyperinkers.com/tattoo-aftercare" target="_blank" rel="noopener"><code>/tattoo-aftercare</code></a></td><td>Trụ</td><td class="num">1.446</td><td>—</td><td class="num">26</td><td class="small">Chuẩn bị &amp; quy trình xăm</td></tr><tr><td><a href="https://hyperinkers.com/blog/tattoo-healing-stages" target="_blank" rel="noopener"><code>/blog/tattoo-healing-stages</code></a></td><td>Con</td><td class="num">3.408</td><td>Chỉ con → trụ</td><td class="num">3</td><td class="small">Chuẩn bị &amp; quy trình xăm, Giá, kích thước &amp; thời gian, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/blog/what-to-avoid-after-getting-a-tattoo" target="_blank" rel="noopener"><code>/blog/what-to-avoid-after-getting-a-tattoo</code></a></td><td>Con</td><td class="num">2.087</td><td>Chỉ con → trụ</td><td class="num">6</td><td class="small">—</td></tr><tr><td><a href="https://hyperinkers.com/blog/drinking-after-getting-a-tattoo" target="_blank" rel="noopener"><code>/blog/drinking-after-getting-a-tattoo</code></a></td><td>Con</td><td class="num">1.501</td><td>Chỉ con → trụ</td><td class="num">3</td><td class="small">Chuẩn bị &amp; quy trình xăm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/blog/can-you-ice-a-new-tattoo" target="_blank" rel="noopener"><code>/blog/can-you-ice-a-new-tattoo</code></a></td><td>Con</td><td class="num">1.443</td><td>Chỉ con → trụ</td><td class="num">2</td><td class="small">Trang chủ &amp; thương hiệu, Ý tưởng, phong cách &amp; mẫu</td></tr></tbody></table></details>
+  <ul class="notes"><li>Trụ là page <code>/tattoo-aftercare</code> (1.446 chữ). Cả 4 bài con đều link lên trụ, nhưng trụ không link xuống bài nào.</li><li>Bài con <code>tattoo-healing-stages</code> (3.408 chữ) dài hơn chính trang trụ.</li><li><b>8 bài dự kiến</b> (infected, peeling, blowout, raised, swim, workout, wash, sunscreen) sẽ đưa cụm lên 13 URL. Trước khi viết thêm, nên để trụ <code>/tattoo-aftercare</code> link xuống các bài con.</li></ul>
+  <details><summary>Bảng URL của cụm</summary><table><thead><tr><th>URL</th><th>Vai trò</th><th>Số chữ</th><th>Liên kết với trụ</th><th>Link vào*</th><th>Link ra cụm khác</th></tr></thead><tbody><tr><td><a href="https://hyperinkers.com/tattoo-aftercare" target="_blank" rel="noopener"><code>/tattoo-aftercare</code></a></td><td>Trụ</td><td class="num">1.446</td><td>—</td><td class="num">26</td><td class="small">Chuẩn bị &amp; quy trình xăm</td></tr><tr><td><a href="https://hyperinkers.com/blog/tattoo-healing-stages" target="_blank" rel="noopener"><code>/blog/tattoo-healing-stages</code></a></td><td>Con</td><td class="num">3.408</td><td>Chỉ con → trụ</td><td class="num">3</td><td class="small">Chuẩn bị &amp; quy trình xăm, Giá, kích thước &amp; thời gian, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/blog/what-to-avoid-after-getting-a-tattoo" target="_blank" rel="noopener"><code>/blog/what-to-avoid-after-getting-a-tattoo</code></a></td><td>Con</td><td class="num">2.087</td><td>Chỉ con → trụ</td><td class="num">6</td><td class="small">—</td></tr><tr><td><a href="https://hyperinkers.com/blog/drinking-after-getting-a-tattoo" target="_blank" rel="noopener"><code>/blog/drinking-after-getting-a-tattoo</code></a></td><td>Con</td><td class="num">1.501</td><td>Chỉ con → trụ</td><td class="num">3</td><td class="small">Chuẩn bị &amp; quy trình xăm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://hyperinkers.com/blog/can-you-ice-a-new-tattoo" target="_blank" rel="noopener"><code>/blog/can-you-ice-a-new-tattoo</code></a></td><td>Con</td><td class="num">1.443</td><td>Chỉ con → trụ</td><td class="num">2</td><td class="small">Trang chủ &amp; thương hiệu, Ý tưởng, phong cách &amp; mẫu</td></tr><tr class="row-plan"><td>infected tattoo</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small"></td></tr><tr class="row-plan"><td>tattoo blowout</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small"></td></tr><tr class="row-plan"><td>tattoo peeling</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small"></td></tr><tr class="row-plan"><td>why is my tattoo raised</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small"></td></tr><tr class="row-plan"><td>how long after a tattoo can you swim</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small"></td></tr><tr class="row-plan"><td>can you workout after getting a tattoo</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small"></td></tr><tr class="row-plan"><td>how often to wash new tattoo</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small"></td></tr><tr class="row-plan"><td>can you put sunscreen on a new tattoo</td><td>Chưa viết</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="small"></td></tr></tbody></table></details>
 </div></section>
 <section id="c-stats"><div class="wrap">
   <p class="sec-tag">CỤM 12 · BLOG</p>
@@ -811,12 +943,12 @@ Tattoo Aftercare: Tips and Instructions
   <p class="sec-sub">Intent: <b>tattoo statistics — không gắn San Antonio</b></p>
   <div class="meta-row"><span class="chip"><b>3</b> URL</span><span class="chip"><b>4.827</b> chữ</span></div>
   <div class="diagram"><svg viewBox="0 0 1100 370" role="img" aria-label="Sơ đồ cụm Thống kê ngành (toàn nước Mỹ)">
-<line class="e-peer" x1="550" y1="55" x2="437" y2="250"/>
 <line class="e-peer" x1="550" y1="55" x2="663" y2="250"/>
+<line class="e-peer" x1="550" y1="55" x2="437" y2="250"/>
 <line class="e-peer" x1="663" y1="250" x2="550" y2="55"/>
 <line class="e-peer" x1="663" y1="250" x2="437" y2="250"/>
-<line class="e-peer" x1="437" y1="250" x2="550" y2="55"/>
 <line class="e-peer" x1="437" y1="250" x2="663" y2="250"/>
+<line class="e-peer" x1="437" y1="250" x2="550" y2="55"/>
 <g class="node"><title>/blog/tattoo-regret-statistics
 Tattoo Regret Statistics: What Percent of People Regret Tattoos?
 1.731 chữ · 2 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="550" cy="55" r="7"/><text class="lbl" x="550" y="41" text-anchor="middle">tattoo-regret-statistics</text></g>
